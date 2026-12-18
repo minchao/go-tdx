@@ -1,0 +1,50 @@
+{
+  "Authorities": [
+    {
+      "AuthorityAddress": "",
+      "AuthorityCode": "PIF",
+      "AuthorityEmail": "",
+      "AuthorityID": "020",
+      "AuthorityName": {
+        "En": "",
+        "Zh_tw": "屏東縣政府"
+      },
+      "AuthorityOID": "",
+      "AuthorityPhone": "08-7320415",
+      "AuthorityUrl": "http://www.pthg.gov.tw/planeab/",
+      "UpdateTime": "2016-12-20T18:00:00+08:00"
+    },
+    {
+      "AuthorityAddress": "",
+      "AuthorityCode": "TIPC",
+      "AuthorityEmail": "user@example.com",
+      "AuthorityID": "041",
+      "AuthorityName": {
+        "En": "Taiwan International Ports Corpotation",
+        "Zh_tw": "臺灣港務股份有限公司"
+      },
+      "AuthorityOID": "2.16.886.101.20003.20008.20077",
+      "AuthorityPhone": "07-5219000",
+      "AuthorityUrl": "https://www.twport.com.tw/",
+      "UpdateTime": "2019-06-11T17:12:22+08:00"
+    },
+    {
+      "AuthorityAddress": "",
+      "AuthorityCode": "LIE",
+      "AuthorityEmail": "user@example.com",
+      "AuthorityID": "026",
+      "AuthorityName": {
+        "En": "",
+        "Zh_tw": "連江縣政府"
+      },
+      "AuthorityOID": "",
+      "AuthorityPhone": "0836-22408",
+      "AuthorityUrl": "http://www.matsu-ebus.tw/",
+      "UpdateTime": "2016-12-20T18:00:00+08:00"
+    }
+  ],
+  "AuthorityCode": "MPB",
+  "UpdateInterval": -1,
+  "UpdateTime": "2026-12-16T13:30:52+08:00",
+  "VersionID": 4460
+}

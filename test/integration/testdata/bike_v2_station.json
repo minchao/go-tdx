@@ -1,0 +1,68 @@
+[
+  {
+    "AuthorityID": "TPE",
+    "BikesCapacity": 28,
+    "ServiceType": 2,
+    "SrcUpdateTime": "2026-12-19T02:51:02+08:00",
+    "StationAddress": {
+      "En": "No.235, Sec. 2, Fuxing S. Rd.",
+      "Zh_tw": "復興南路二段235號前"
+    },
+    "StationID": "500101001",
+    "StationName": {
+      "En": "YouBike2.0_MRT Technology Bldg. Sta.",
+      "Zh_tw": "YouBike2.0_捷運科技大樓站"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmgc77",
+      "PositionLat": 25.02605,
+      "PositionLon": 121.5436
+    },
+    "StationUID": "TPE500101001",
+    "UpdateTime": "2026-12-19T02:52:32+08:00"
+  },
+  {
+    "AuthorityID": "TPE",
+    "BikesCapacity": 21,
+    "ServiceType": 2,
+    "SrcUpdateTime": "2026-12-19T02:51:02+08:00",
+    "StationAddress": {
+      "En": "No.273, Sec. 2, Fuxing S. Rd. (West)",
+      "Zh_tw": "復興南路二段273號西側"
+    },
+    "StationID": "500101002",
+    "StationName": {
+      "En": "YouBike2.0_No.273, Sec. 2, Fuxing S. Rd.",
+      "Zh_tw": "YouBike2.0_復興南路二段273號前"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmgc2f",
+      "PositionLat": 25.02565,
+      "PositionLon": 121.54357
+    },
+    "StationUID": "TPE500101002",
+    "UpdateTime": "2026-12-19T02:52:32+08:00"
+  },
+  {
+    "AuthorityID": "TPE",
+    "BikesCapacity": 28,
+    "ServiceType": 2,
+    "SrcUpdateTime": "2026-12-19T02:51:02+08:00",
+    "StationAddress": {
+      "En": "No. 7, Ln. 96, Sec. 2, Heping E. Rd",
+      "Zh_tw": "和平東路二段96巷7號"
+    },
+    "StationID": "500101003",
+    "StationName": {
+      "En": "YouBike2.0_NTUE Experiment Elementary School (East)",
+      "Zh_tw": "YouBike2.0_國北教大實小東側門"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmex9h",
+      "PositionLat": 25.02429,
+      "PositionLon": 121.54124
+    },
+    "StationUID": "TPE500101003",
+    "UpdateTime": "2026-12-19T02:52:32+08:00"
+  }
+]

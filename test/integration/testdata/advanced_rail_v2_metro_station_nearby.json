@@ -1,0 +1,50 @@
+[
+  {
+    "BikeAllowOnHoliday": false,
+    "LocationCity": "臺北市",
+    "LocationCityCode": "TPE",
+    "LocationTown": "中正區",
+    "LocationTownCode": "63000050",
+    "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+    "StationAddress": "100009臺北市中正區忠孝西路1段49號",
+    "StationID": "BL12",
+    "StationName": {
+      "En": "Taipei Main Station",
+      "Ja": "台北駅",
+      "Ko": "타이베이 역",
+      "Zh_tw": "台北車站"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmpw32",
+      "PositionLat": 25.04631,
+      "PositionLon": 121.517415
+    },
+    "StationUID": "TRTC-BL12",
+    "UpdateTime": "2026-10-02T17:00:00+08:00",
+    "VersionID": 8
+  },
+  {
+    "BikeAllowOnHoliday": false,
+    "LocationCity": "臺北市",
+    "LocationCityCode": "TPE",
+    "LocationTown": "中正區",
+    "LocationTownCode": "63000050",
+    "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+    "StationAddress": "100009臺北市中正區忠孝西路1段49號",
+    "StationID": "R10",
+    "StationName": {
+      "En": "Taipei Main Station",
+      "Ja": "台北駅",
+      "Ko": "타이베이 역",
+      "Zh_tw": "台北車站"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmpw32",
+      "PositionLat": 25.04631,
+      "PositionLon": 121.517415
+    },
+    "StationUID": "TRTC-R10",
+    "UpdateTime": "2026-10-02T17:00:00+08:00",
+    "VersionID": 8
+  }
+]

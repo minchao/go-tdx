@@ -1,0 +1,32 @@
+[
+  {
+    "AuthorityCode": "KEE",
+    "AuthorityID": "011",
+    "AuthorityName": {
+      "Zh_tw": "基隆市政府"
+    },
+    "AuthorityPhone": "(02)2425-8236",
+    "AuthorityUrl": "http://www.klcg.gov.tw/tourism/",
+    "UpdateTime": "2016-12-20T18:00:00+08:00"
+  },
+  {
+    "AuthorityCode": "TNN",
+    "AuthorityID": "008",
+    "AuthorityName": {
+      "Zh_tw": "臺南市政府"
+    },
+    "AuthorityPhone": "06-2991111",
+    "AuthorityUrl": "http://www.tainan.gov.tw/traffic/",
+    "UpdateTime": "2016-12-20T18:00:00+08:00"
+  },
+  {
+    "AuthorityCode": "CYI",
+    "AuthorityID": "019",
+    "AuthorityName": {
+      "Zh_tw": "嘉義市政府"
+    },
+    "AuthorityPhone": "(05)2294581#2",
+    "AuthorityUrl": "http://www.chiayi.gov.tw/web/traffic/",
+    "UpdateTime": "2016-12-20T18:00:00+08:00"
+  }
+]

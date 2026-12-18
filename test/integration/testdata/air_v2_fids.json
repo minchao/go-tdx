@@ -1,0 +1,110 @@
+[
+  {
+    "AirportID": "TPE",
+    "FIDSArrival": [
+      {
+        "AcType": "B737-800",
+        "ActualArrivalTime": "2026-12-17T23:44",
+        "AirlineID": "ZE",
+        "ArrivalAirportID": "TPE",
+        "ArrivalRemark": "已到ARRIVED",
+        "BaggageClaim": "05",
+        "DepartureAirportID": "CJU",
+        "EstimatedArrivalTime": "2026-12-17T23:44",
+        "FlightDate": "2026-12-18",
+        "FlightNumber": "885",
+        "Gate": " B3",
+        "IsCargo": false,
+        "ScheduleArrivalTime": "2026-12-18T00:05",
+        "Terminal": "1",
+        "UpdateTime": "2026-12-19T02:50:49+08:00"
+      },
+      {
+        "AcType": "B737-800",
+        "ActualArrivalTime": "2026-12-18T00:09",
+        "AirlineID": "ZE",
+        "ArrivalAirportID": "TPE",
+        "ArrivalRemark": "已到ARRIVED",
+        "BaggageClaim": "01",
+        "DepartureAirportID": "PUS",
+        "EstimatedArrivalTime": "2026-12-18T00:09",
+        "FlightDate": "2026-12-18",
+        "FlightNumber": "983",
+        "Gate": " A5",
+        "IsCargo": false,
+        "ScheduleArrivalTime": "2026-12-18T00:15",
+        "Terminal": "1",
+        "UpdateTime": "2026-12-19T02:50:49+08:00"
+      },
+      {
+        "AcType": "B737-800",
+        "ActualArrivalTime": "2026-12-18T00:21",
+        "AirlineID": "ZE",
+        "ArrivalAirportID": "TPE",
+        "ArrivalRemark": "已到ARRIVED",
+        "BaggageClaim": "03",
+        "DepartureAirportID": "PUS",
+        "EstimatedArrivalTime": "2026-12-18T00:21",
+        "FlightDate": "2026-12-18",
+        "FlightNumber": "987",
+        "Gate": " B1",
+        "IsCargo": false,
+        "ScheduleArrivalTime": "2026-12-18T00:25",
+        "Terminal": "1",
+        "UpdateTime": "2026-12-19T02:50:49+08:00"
+      }
+    ],
+    "FIDSDeparture": [
+      {
+        "AcType": "A350-100",
+        "ActualDepartureTime": "2026-12-18T00:29",
+        "AirlineID": "JX",
+        "ArrivalAirportID": "SFO",
+        "CheckCounter": "9",
+        "DepartureAirportID": "TPE",
+        "DepartureRemark": "出發DEPARTED",
+        "EstimatedDepartureTime": "2026-12-18T00:29",
+        "FlightDate": "2026-12-18",
+        "FlightNumber": "12",
+        "Gate": "D11",
+        "IsCargo": false,
+        "ScheduleDepartureTime": "2026-12-18T00:05",
+        "Terminal": "2",
+        "UpdateTime": "2026-12-19T02:50:49+08:00"
+      },
+      {
+        "ActualDepartureTime": "2026-12-18T00:29",
+        "AirlineID": "AA",
+        "ArrivalAirportID": "SFO",
+        "CheckCounter": "9",
+        "DepartureAirportID": "TPE",
+        "DepartureRemark": "出發DEPARTED",
+        "EstimatedDepartureTime": "2026-12-18T00:29",
+        "FlightDate": "2026-12-18",
+        "FlightNumber": "8366",
+        "Gate": "D11",
+        "IsCargo": false,
+        "ScheduleDepartureTime": "2026-12-18T00:05",
+        "Terminal": "2",
+        "UpdateTime": "2026-12-19T02:50:49+08:00"
+      },
+      {
+        "ActualDepartureTime": "2026-12-18T00:29",
+        "AirlineID": "AS",
+        "ArrivalAirportID": "SFO",
+        "CheckCounter": "9",
+        "DepartureAirportID": "TPE",
+        "DepartureRemark": "出發DEPARTED",
+        "EstimatedDepartureTime": "2026-12-18T00:29",
+        "FlightDate": "2026-12-18",
+        "FlightNumber": "7218",
+        "Gate": "D11",
+        "IsCargo": false,
+        "ScheduleDepartureTime": "2026-12-18T00:05",
+        "Terminal": "2",
+        "UpdateTime": "2026-12-19T02:50:49+08:00"
+      }
+    ],
+    "UpdateTime": "2026-12-19T02:50:50+08:00"
+  }
+]

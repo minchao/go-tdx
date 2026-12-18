@@ -1,0 +1,391 @@
+{
+  "AuthorityCode": "MPB",
+  "ShipLiveBoardses": [
+    {
+      "ArrivalLiveBoards": [
+        {
+          "ArrivalRemark": "準時",
+          "ArrivalRemarkEn": "On Time",
+          "CancelReason": "",
+          "ChangeNotice": "2026/12/19，X255．台東富岡綠島南寮航線航線，船舶由綠島之晟(016018)變更為綠島之星(015366)。(龍鴻)(綠島之星)",
+          "DeparturePortID": "TWTTT",
+          "DeparturePortName": {
+            "En": "Taitung Fugang",
+            "ZhTw": "台東富岡港"
+          },
+          "EstimateArrivalTime": "2026-12-19T10:20:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledArrivalTime": "2026-12-19T10:20:00+08:00",
+          "VesselID": "015366",
+          "VesselName": {
+            "En": "GREEN ISLAND STAR",
+            "Zh_tw": "綠島之星"
+          }
+        },
+        {
+          "ArrivalRemark": "準時",
+          "ArrivalRemarkEn": "On Time",
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DeparturePortID": "TWTTT",
+          "DeparturePortName": {
+            "En": "Taitung Fugang",
+            "ZhTw": "台東富岡港"
+          },
+          "EstimateArrivalTime": "2104-06-15T16:20:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledArrivalTime": "2104-06-15T16:20:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        },
+        {
+          "ArrivalRemark": "取消",
+          "ArrivalRemarkEn": "Cancelled",
+          "CancelReason": "其他因素/業務調整",
+          "ChangeNotice": "2014/06/15，原15:00台東富岡 － 綠島南寮航班，因業務調整停駛。(大發)(金星3號)",
+          "DeparturePortID": "TWTTT",
+          "DeparturePortName": {
+            "En": "Taitung Fugang",
+            "ZhTw": "台東富岡港"
+          },
+          "EstimateArrivalTime": "2104-06-15T16:20:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledArrivalTime": "2104-06-15T16:20:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        }
+      ],
+      "DepartureLiveBoards": [
+        {
+          "ArrivalPortID": "TWTTT",
+          "ArrivalPortName": {
+            "En": "Taitung Fugang",
+            "ZhTw": "台東富岡港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2014-06-15T16:30:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledDepartureTime": "2014-06-15T16:30:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        },
+        {
+          "ArrivalPortID": "TWTTT",
+          "ArrivalPortName": {
+            "En": "Taitung Fugang",
+            "ZhTw": "台東富岡港"
+          },
+          "CancelReason": "其他因素/業務調整",
+          "ChangeNotice": "2014/06/15，原16:00綠島南寮 － 台東富岡航班，因業務調整停駛。(大發)(金星3號)",
+          "DepartureRemark": "取消",
+          "DepartureRemarkEn": "Cancelled",
+          "EstimateDepartureTime": "2014-06-15T16:30:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledDepartureTime": "2014-06-15T16:30:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        },
+        {
+          "ArrivalPortID": "TWTTT",
+          "ArrivalPortName": {
+            "En": "Taitung Fugang",
+            "ZhTw": "台東富岡港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "2026/12/19，X255．台東富岡綠島南寮航線航線，船舶由綠島之晟(016018)變更為綠島之星(015366)。(龍鴻)(綠島之星)",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2026-12-19T14:30:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledDepartureTime": "2026-12-19T14:30:00+08:00",
+          "VesselID": "015366",
+          "VesselName": {
+            "En": "GREEN ISLAND STAR",
+            "Zh_tw": "綠島之星"
+          }
+        }
+      ],
+      "PortID": "TWGNI",
+      "PortName": {
+        "En": "Green Island Nanlao",
+        "ZhTw": "綠島南寮港"
+      },
+      "ShipDate": "2026-12-19T00:00:00+08:00",
+      "UpdateTime": "2026-12-19T02:50:22+08:00"
+    },
+    {
+      "ArrivalLiveBoards": [
+        {
+          "ArrivalRemark": "準時",
+          "ArrivalRemarkEn": "On Time",
+          "CancelReason": "",
+          "ChangeNotice": "2026/12/19，X255．台東富岡綠島南寮航線航線，船舶由綠島之晟(016018)變更為綠島之星(015366)。(龍鴻)(綠島之星)",
+          "DeparturePortID": "TWGNI",
+          "DeparturePortName": {
+            "En": "Green Island Nanlao",
+            "ZhTw": "綠島南寮港"
+          },
+          "EstimateArrivalTime": "2026-12-19T15:20:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledArrivalTime": "2026-12-19T15:20:00+08:00",
+          "VesselID": "015366",
+          "VesselName": {
+            "En": "GREEN ISLAND STAR",
+            "Zh_tw": "綠島之星"
+          }
+        },
+        {
+          "ArrivalRemark": "準時",
+          "ArrivalRemarkEn": "On Time",
+          "CancelReason": "",
+          "ChangeNotice": "2026/12/19加開由蘭嶼開元港-台東富岡港班次。(大發)(金星3號)",
+          "DeparturePortID": "TWKYD",
+          "DeparturePortName": {
+            "En": "Orchid Island Kaiyuang",
+            "ZhTw": "蘭嶼開元港"
+          },
+          "EstimateArrivalTime": "2026-12-19T15:30:00+08:00",
+          "RouteID": "FGOI",
+          "ScheduledArrivalTime": "2026-12-19T15:30:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        },
+        {
+          "ActualArrivalTime": "2104-06-15T17:20:00+08:00",
+          "ArrivalRemark": "進港",
+          "ArrivalRemarkEn": "Arrival",
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DeparturePortID": "TWGNI",
+          "DeparturePortName": {
+            "En": "Green Island Nanlao",
+            "ZhTw": "綠島南寮港"
+          },
+          "EstimateArrivalTime": "2104-06-15T17:20:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledArrivalTime": "2104-06-15T17:20:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        }
+      ],
+      "DepartureLiveBoards": [
+        {
+          "ArrivalPortID": "TWGNI",
+          "ArrivalPortName": {
+            "En": "Green Island Nanlao",
+            "ZhTw": "綠島南寮港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2014-06-15T15:30:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledDepartureTime": "2014-06-15T15:30:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        },
+        {
+          "ArrivalPortID": "TWGNI",
+          "ArrivalPortName": {
+            "En": "Green Island Nanlao",
+            "ZhTw": "綠島南寮港"
+          },
+          "CancelReason": "其他因素/業務調整",
+          "ChangeNotice": "2014/06/15，原15:00台東富岡 － 綠島南寮航班，因業務調整停駛。(大發)(金星3號)",
+          "DepartureRemark": "取消",
+          "DepartureRemarkEn": "Cancelled",
+          "EstimateDepartureTime": "2014-06-15T15:30:00+08:00",
+          "RouteID": "FGGI",
+          "ScheduledDepartureTime": "2014-06-15T15:30:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        },
+        {
+          "ArrivalPortID": "TWKYD",
+          "ArrivalPortName": {
+            "En": "Orchid Island Kaiyuang",
+            "ZhTw": "蘭嶼開元港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "2026/12/19加開由台東富岡港-蘭嶼開元港班次。(大發)(金星3號)",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2026-12-19T09:00:00+08:00",
+          "RouteID": "FGOI",
+          "ScheduledDepartureTime": "2026-12-19T09:00:00+08:00",
+          "VesselID": "014659",
+          "VesselName": {
+            "En": "GOLD STAR No.3",
+            "Zh_tw": "金星3號"
+          }
+        }
+      ],
+      "PortID": "TWTTT",
+      "PortName": {
+        "En": "Taitung Fugang",
+        "ZhTw": "台東富岡港"
+      },
+      "ShipDate": "2026-12-19T00:00:00+08:00",
+      "UpdateTime": "2026-12-19T02:50:22+08:00"
+    },
+    {
+      "ArrivalLiveBoards": [
+        {
+          "ArrivalRemark": "準時",
+          "ArrivalRemarkEn": "On Time",
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DeparturePortID": "TW027",
+          "DeparturePortName": {
+            "En": "Penghu Chipei Fishing Harbor",
+            "ZhTw": "吉貝漁港"
+          },
+          "EstimateArrivalTime": "2026-12-19T07:20:00+08:00",
+          "RouteID": "CKJB",
+          "ScheduledArrivalTime": "2026-12-19T07:20:00+08:00",
+          "VesselID": "016682",
+          "VesselName": {
+            "En": "BAISHA STAR 2",
+            "Zh_tw": "白沙之星2號"
+          }
+        },
+        {
+          "ArrivalRemark": "準時",
+          "ArrivalRemarkEn": "On Time",
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DeparturePortID": "TW027",
+          "DeparturePortName": {
+            "En": "Penghu Chipei Fishing Harbor",
+            "ZhTw": "吉貝漁港"
+          },
+          "EstimateArrivalTime": "2026-12-19T13:50:00+08:00",
+          "RouteID": "CKJB",
+          "ScheduledArrivalTime": "2026-12-19T13:50:00+08:00",
+          "VesselID": "016682",
+          "VesselName": {
+            "En": "BAISHA STAR 2",
+            "Zh_tw": "白沙之星2號"
+          }
+        },
+        {
+          "ArrivalRemark": "取消",
+          "ArrivalRemarkEn": "Cancelled",
+          "CancelReason": "航班異動",
+          "ChangeNotice": "2026/12/19，X461．赤崁<=>吉貝航線，原訂14:00-14:15航班，變更為13:30-13:50航班。(海上明珠國際開發)(白沙之星2號)",
+          "DeparturePortID": "TW027",
+          "DeparturePortName": {
+            "En": "Penghu Chipei Fishing Harbor",
+            "ZhTw": "吉貝漁港"
+          },
+          "EstimateArrivalTime": "2026-12-19T14:15:00+08:00",
+          "RouteID": "CKJB",
+          "ScheduledArrivalTime": "2026-12-19T14:15:00+08:00",
+          "VesselID": "016682",
+          "VesselName": {
+            "En": "BAISHA STAR 2",
+            "Zh_tw": "白沙之星2號"
+          }
+        }
+      ],
+      "DepartureLiveBoards": [
+        {
+          "ArrivalPortID": "TW027",
+          "ArrivalPortName": {
+            "En": "Penghu Chipei Fishing Harbor",
+            "ZhTw": "吉貝漁港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2026-12-19T06:15:00+08:00",
+          "RouteID": "CKJB",
+          "ScheduledDepartureTime": "2026-12-19T06:15:00+08:00",
+          "VesselID": "016682",
+          "VesselName": {
+            "En": "BAISHA STAR 2",
+            "Zh_tw": "白沙之星2號"
+          }
+        },
+        {
+          "ArrivalPortID": "TW027",
+          "ArrivalPortName": {
+            "En": "Penghu Chipei Fishing Harbor",
+            "ZhTw": "吉貝漁港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2026-12-19T11:15:00+08:00",
+          "RouteID": "CKJB",
+          "ScheduledDepartureTime": "2026-12-19T11:15:00+08:00",
+          "VesselID": "016682",
+          "VesselName": {
+            "En": "BAISHA STAR 2",
+            "Zh_tw": "白沙之星2號"
+          }
+        },
+        {
+          "ArrivalPortID": "TW027",
+          "ArrivalPortName": {
+            "En": "Penghu Chipei Fishing Harbor",
+            "ZhTw": "吉貝漁港"
+          },
+          "CancelReason": "",
+          "ChangeNotice": "",
+          "DepartureRemark": "準時",
+          "DepartureRemarkEn": "On Time",
+          "EstimateDepartureTime": "2026-12-19T16:30:00+08:00",
+          "RouteID": "CKJB",
+          "ScheduledDepartureTime": "2026-12-19T16:30:00+08:00",
+          "VesselID": "016682",
+          "VesselName": {
+            "En": "BAISHA STAR 2",
+            "Zh_tw": "白沙之星2號"
+          }
+        }
+      ],
+      "PortID": "TW028",
+      "PortName": {
+        "En": "Penghu Chikan Fishing Harbor",
+        "ZhTw": "赤崁漁港"
+      },
+      "ShipDate": "2026-12-19T00:00:00+08:00",
+      "UpdateTime": "2026-12-19T02:50:19+08:00"
+    }
+  ],
+  "SrcUpdateInterval": 600,
+  "SrcUpdateTime": "2026-12-19T02:50:22+08:00",
+  "UpdateInterval": -1,
+  "UpdateTime": "2026-12-19T02:51:51+08:00"
+}

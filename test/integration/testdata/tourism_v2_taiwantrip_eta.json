@@ -1,0 +1,74 @@
+[
+  {
+    "Direction": 1,
+    "RouteID": "49",
+    "RouteUID": "LIE49",
+    "SrcUpdateTime": "2026-12-19T00:15:36+08:00",
+    "StopID": "137",
+    "StopName": {
+      "En": "Tangqi Bus Station",
+      "Zh_tw": "塘岐站"
+    },
+    "StopStatus": 1,
+    "StopUID": "LIE137",
+    "SubRouteID": "49",
+    "SubRouteName": {
+      "En": "Beigan to Peace Memorial Park Route (Morning)",
+      "Zh_tw": "台灣好行北竿戰爭和平公園線(上午線)"
+    },
+    "SubRouteUID": "LIE49",
+    "TaiwanTripName": {
+      "En": "Beigan to Peace Memorial Park Route (Morning)",
+      "Zh_tw": "北竿-戰爭和平公園線(上午，郵輪式公車)"
+    },
+    "UpdateTime": "2026-12-19T00:15:36+08:00"
+  },
+  {
+    "Direction": 1,
+    "RouteID": "49",
+    "RouteUID": "LIE49",
+    "SrcUpdateTime": "2026-12-19T00:15:36+08:00",
+    "StopID": "153",
+    "StopName": {
+      "En": "Tangqi Bus Station",
+      "Zh_tw": "塘岐站"
+    },
+    "StopStatus": 1,
+    "StopUID": "LIE153",
+    "SubRouteID": "49",
+    "SubRouteName": {
+      "En": "Beigan to Peace Memorial Park Route (Morning)",
+      "Zh_tw": "台灣好行北竿戰爭和平公園線(上午線)"
+    },
+    "SubRouteUID": "LIE49",
+    "TaiwanTripName": {
+      "En": "Beigan to Peace Memorial Park Route (Morning)",
+      "Zh_tw": "北竿-戰爭和平公園線(上午，郵輪式公車)"
+    },
+    "UpdateTime": "2026-12-19T00:15:36+08:00"
+  },
+  {
+    "Direction": 1,
+    "RouteID": "49",
+    "RouteUID": "LIE49",
+    "SrcUpdateTime": "2026-12-19T00:15:36+08:00",
+    "StopID": "188",
+    "StopName": {
+      "En": "War and Peace Memorial Park",
+      "Zh_tw": "戰爭和平公園"
+    },
+    "StopStatus": 1,
+    "StopUID": "LIE188",
+    "SubRouteID": "49",
+    "SubRouteName": {
+      "En": "Beigan to Peace Memorial Park Route (Morning)",
+      "Zh_tw": "台灣好行北竿戰爭和平公園線(上午線)"
+    },
+    "SubRouteUID": "LIE49",
+    "TaiwanTripName": {
+      "En": "Beigan to Peace Memorial Park Route (Morning)",
+      "Zh_tw": "北竿-戰爭和平公園線(上午，郵輪式公車)"
+    },
+    "UpdateTime": "2026-12-19T00:15:36+08:00"
+  }
+]

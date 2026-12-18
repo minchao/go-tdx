@@ -1,0 +1,68 @@
+[
+  {
+    "AuthorityID": "004",
+    "Bearing": "E",
+    "City": "Taipei",
+    "CityCode": "TPE",
+    "LocationCityCode": "TPE",
+    "StationID": "1886",
+    "StopAddress": "捷運臺北車站M6出口(向東)",
+    "StopID": "10175",
+    "StopName": {
+      "En": "Taipei Main Sta. (Zhongxiao)",
+      "Zh_tw": "臺北車站(忠孝)"
+    },
+    "StopPosition": {
+      "GeoHash": "wsqqmptcp",
+      "PositionLat": 25.0462559043502,
+      "PositionLon": 121.51700353811
+    },
+    "StopUID": "TPE10175",
+    "UpdateTime": "2026-12-18T22:12:43+08:00",
+    "VersionID": 8582
+  },
+  {
+    "AuthorityID": "004",
+    "Bearing": "W",
+    "City": "Taipei",
+    "CityCode": "TPE",
+    "LocationCityCode": "TPE",
+    "StationID": "1000082",
+    "StopAddress": "捷運臺北車站M5出口~M4出口(交7)(向西)",
+    "StopID": "10654",
+    "StopName": {
+      "En": "Taipei Main Sta. (Zhongxiao)",
+      "Zh_tw": "臺北車站(忠孝)"
+    },
+    "StopPosition": {
+      "GeoHash": "wsqqmptf8",
+      "PositionLat": 25.0465408,
+      "PositionLon": 121.5167218
+    },
+    "StopUID": "TPE10654",
+    "UpdateTime": "2026-12-18T22:12:43+08:00",
+    "VersionID": 8582
+  },
+  {
+    "AuthorityID": "004",
+    "Bearing": "E",
+    "City": "Taipei",
+    "CityCode": "TPE",
+    "LocationCityCode": "TPE",
+    "StationID": "1886",
+    "StopAddress": "捷運臺北車站M6出口",
+    "StopID": "10672",
+    "StopName": {
+      "En": "Taipei Main Sta. (Zhongxiao)",
+      "Zh_tw": "臺北車站(忠孝)"
+    },
+    "StopPosition": {
+      "GeoHash": "wsqqmptcp",
+      "PositionLat": 25.0462559043502,
+      "PositionLon": 121.51700353811
+    },
+    "StopUID": "TPE10672",
+    "UpdateTime": "2026-12-18T22:12:43+08:00",
+    "VersionID": 8582
+  }
+]
