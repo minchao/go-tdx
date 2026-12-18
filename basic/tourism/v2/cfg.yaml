@@ -1,0 +1,5 @@
+package: tourism
+output: basic/tourism/v2/tourism.gen.go
+generate:
+  models: true
+  client: true
