@@ -1,0 +1,312 @@
+{
+  "value": [
+    {
+      "AlternateNames": [],
+      "AssetsClass": null,
+      "AttractionClasses": [
+        16
+      ],
+      "AttractionID": "Attraction_345040000G_000001",
+      "AttractionName": "太平山國家森林遊樂區",
+      "Description": "蹦蹦車、溫泉、高山湖泊、巨木森林與國寶山毛櫸，鋪成了太平山國家森林遊樂區超過百年歷史的綿長軌跡。  太平山舊稱「眠腦」，是泰雅族語「鬱鬱蒼蒼」之意。1914年，日本人先做了資源調查，1915年決議開發。《台灣日日新報》在1936年7月28日報導：「太平山之名乃由現在事務所轉移前，當時主任技師中里氏，將蕃語直譯者。且佐久間總督五年討伐告終，天下歸於太平之意」。所以，「天下太平」才是太平山地名真正的由來，命名者正是踏查先鋒中里正。  海拔2000公尺的太平山，是僅次於阿里山的林業傳奇，1915年日本人開始這裡的伐木事業，後來由國民政府接手，成為台灣最大的林場，最後在1983年轉型為遊樂區，留下見晴鐵道、蹦蹦車等珍貴的遺跡。  人們可以漫步在鎮安宮後的原始林間，讓思緒翱翔在過往巨木滿山的年代。沿著時常遇見台灣獼猴、帝雉等動物的翠峰景觀道路行駛，終點是台灣面積最大高山湖泊，海拔1840公尺的翠峰湖，對岸是國寶台灣山毛櫸的家，秋天可以沿著4公里的步道欣賞滿山金黃耀眼。  收費站不遠處的鳩之澤溫泉，是聞名遐邇的碳酸泉，也是這裏的一大特色。太平山國家森林遊樂區，絕對是喜歡大自然的您，拜訪宜蘭的第一選擇。",
+      "Facilities": [],
+      "FeeInfo": "",
+      "Geometry": null,
+      "Images": [
+        {
+          "Description": "照片提供｜宜蘭分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "翠峰湖日出",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0100001/01_%E5%A4%AA%E5%B9%B3%E5%B1%B1%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80.jpg",
+          "Width": null
+        },
+        {
+          "Description": "照片提供｜宜蘭分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "雲海",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0100001/02_BASE_01.jpg",
+          "Width": null
+        },
+        {
+          "Description": "照片提供｜宜蘭分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "瀑布",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0100001/03_P176-177.jpg",
+          "Width": null
+        }
+      ],
+      "IsAccessibleForFree": null,
+      "IsPublicAccess": 1,
+      "LocatedCities": [],
+      "MapURLs": [],
+      "Organizations": [],
+      "ParkingInfo": "大型車：100元。小型車：100元。機車：20元。",
+      "PaymentMethods": [],
+      "PositionLat": 24.5574676798311,
+      "PositionLon": 121.499499620269,
+      "PostalAddress": {
+        "City": "宜蘭縣",
+        "CityCode": "10002",
+        "StreetAddress": "太平巷58之1號",
+        "Town": "大同鄉",
+        "TownCode": "10002110",
+        "ZipCode": "267"
+      },
+      "Remarks": "",
+      "ReservationURLs": [
+        "https://forestpass.welcometw.com/tour/listAll?category=p8b"
+      ],
+      "SameAsURLs": [],
+      "ServiceStatus": 1,
+      "ServiceTimeInfo": "",
+      "SocialMediaURLs": [
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "太平山國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://www.facebook.com/tps100.forest"
+        },
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "太平山國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://www.instagram.com/taipingshan100/"
+        },
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "雲煙森林畫太平－太平山國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://youtu.be/MzUk6FJKQYE"
+        }
+      ],
+      "Tags": [
+        "賞楓",
+        "雲海",
+        "檜木原始林"
+      ],
+      "Telephones": [
+        {
+          "Ext": null,
+          "Tel": "(03)9770766"
+        },
+        {
+          "Ext": null,
+          "Tel": "(03)9809619"
+        },
+        {
+          "Ext": null,
+          "Tel": "(03)9809806"
+        }
+      ],
+      "TrafficInfo": "［開車前往］從台北出發（經宜蘭交流道）：台北→國道5號→宜蘭(交流道)→省道台7線→省道台7甲線(3.7K)→宜專1線→土場→鳩之澤→太平山。［開車前往］從台北出發（經羅東交流道）：台北→國道5號→羅東(交流道)→省道台7丙線→省道台7線→省道台7甲線(3.7K)→宜專1線→土場→鳩之澤→太平山。［開車前往］從台北出發（經省道台9線(北宜公路)）：台北→省道台9線(北宜公路)→頭城鎮→宜蘭市→省道台7線→省道台7甲線(3.7K)→宜專1線→土場→鳩之澤→太平山［開車前往］從基隆出發：基隆→省道台2線(濱海公路) →壯圍→省道台7線→省道台7甲線(3.7K)→宜專1線→土場→鳩之澤→太平山。［開車前往］從桃園出發：桃園→大溪→省道台7線(北橫公路)→省道台7甲線(3.7K)→宜專1線→土場→鳩之澤→太平山。［開車前往］從花蓮出發：花蓮→省道台9線(蘇花公路)→省道台7丙線→省道台7線→省道台7甲線(3.7K)→宜專1線→土場→鳩之澤→太平山。［大眾運輸］搭乘國光客運：每日行駛(平日:1750 假日:1750A)。旅程時間：約2時30分鐘。電話：宜蘭站03-9384171、羅東站03-9567505。網址：http://www.kingbus.com.tw。購票方式：國光客運臨櫃購票、網路購票及三大超商(7-11、全家及萊爾富)購票。預定當日起15天內車票(含回程訂位) ◎去程(發車時間)：宜蘭07:40、羅東08:00(宜蘭+20分鐘為羅東發車時間) ；抵達太平山10:30。 ◎回程(發車時間)：太平山14:30；鳩之澤16:10，抵達羅東17:30、宜蘭17:50。［大眾運輸］搭乘觀光局台灣觀光巴士：搭乘觀光局台灣觀巴-宜蘭太平山自然之旅一日遊，四人即可成行（提供英、日外語導覽） https://www.taiwantourbus.com.tw/C/tour/tw/yilan-taipingshan-nature-tour［大眾運輸］參加太平山策略聯盟夥伴套裝行程：太平山國家森林遊樂區生態旅遊策略聯盟夥伴，有4家旅行社夥伴，可提供接駁及套裝行程。說明網址：http://goo.gl/BP1YdE",
+      "UpdateTime": "2026-12-18T12:20:15+08:00",
+      "VisitDuration": null,
+      "WebsiteUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0100001"
+    },
+    {
+      "AlternateNames": [],
+      "AssetsClass": null,
+      "AttractionClasses": [
+        16
+      ],
+      "AttractionID": "Attraction_345040000G_000002",
+      "AttractionName": "滿月圓國家森林遊樂區",
+      "Description": "在三峽大豹溪的上游，一條叫做蚋子溪的支流上，座落著一個擁有瀑布、生態與楓紅的美麗小天地：滿月圓國家森林遊樂區。  距離三峽市區約40分鐘的滿月圓國家森林遊樂區，海拔在300至1700公尺之間，終年潮濕涼爽，孕育了豐富的蕨類生態，連對環境要求高的「團扇蕨」都可以找到。過去這裡曾有小規模的伐木，今日整齊的人造林見證了那段歲月。  這裡有豐富的鳥類、兩棲類及蝴蝶生態，像是少見的白喉笑鶇、赤腹山雀等，都是滿月圓重要的鳥明星喔！而每年12月左右，這裏的楓紅也美得動人，有「台灣最美低海拔楓紅」的美譽。  位於健行步道盡頭的滿月圓瀑布與處女瀑布，也是遊樂區的兩大美景，從滿月小橋上望去，只見一垂高十餘公尺之大石壁遮掩滿月圓瀑布上端，瀑布直沖而下，聲勢極為壯麗，處女瀑布則較為溫柔婉約，在陽光普照之日，光影在水瀑間折射變化，時常可見瀑布有著虹彩般的絢麗。",
+      "Facilities": [],
+      "FeeInfo": "",
+      "Geometry": null,
+      "Images": [
+        {
+          "Description": "照片提供｜新竹分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "滿月圓國家森林遊樂區蝴蝶",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200001/DSCN1261.jpg",
+          "Width": null
+        },
+        {
+          "Description": "照片提供｜新竹分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "滿月圓國家森林遊樂區自導步道",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200001/DSCN1288.jpg",
+          "Width": null
+        },
+        {
+          "Description": "照片提供｜新竹分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "滿月圓國家森林遊樂區步道",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200001/DSCN1497.jpg",
+          "Width": null
+        }
+      ],
+      "IsAccessibleForFree": null,
+      "IsPublicAccess": 1,
+      "LocatedCities": [],
+      "MapURLs": [],
+      "Organizations": [],
+      "ParkingInfo": "大型車：100元，按次收費，每次新台幣100元。115年9月1日開始正式收費。小型車：100元，按次收費，每次新台幣100元。115年9月1日開始正式收費。",
+      "PaymentMethods": [],
+      "PositionLat": 24.8307811041726,
+      "PositionLon": 121.444585295549,
+      "PostalAddress": {
+        "City": "新北市",
+        "CityCode": "65000",
+        "StreetAddress": "有木里有木174-1號",
+        "Town": "三峽區",
+        "TownCode": "65000090",
+        "ZipCode": "237"
+      },
+      "Remarks": "",
+      "ReservationURLs": [
+        "https://forestpass.welcometw.com/tour/listAll?category=r6G"
+      ],
+      "SameAsURLs": [],
+      "ServiceStatus": 1,
+      "ServiceTimeInfo": "",
+      "SocialMediaURLs": [
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "滿月圓國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://www.facebook.com/ManyueyuanNationalForest/"
+        },
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "滿月圓國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://www.instagram.com/manyueyuanforest?igsh=dTBsOTdhc3kydTVo&utm_source=qr"
+        },
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "滿月圓國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://youtu.be/g-xpb0Y1kYY"
+        }
+      ],
+      "Tags": [
+        "國家森林遊樂區",
+        "瀑布",
+        "登山"
+      ],
+      "Telephones": [
+        {
+          "Ext": null,
+          "Tel": "(02)26720004"
+        },
+        {
+          "Ext": null,
+          "Tel": "(02)26720542"
+        }
+      ],
+      "TrafficInfo": "［開車前往］路線一：國道3號→三鶯交流道→縣道110線→三峽→省道台3線→大埔→左岔路往省道台7乙線→湊合→插角→有木里方向→樂樂谷→滿月圓國家森林遊樂區(共4個停車場，第1號為小型停車場38格、第2號為大小型車停車場(具807公車候車亭)，大型停車格10格，小型停車格29格，第3號為小型車兩層停車場，上層為28個格、下層為20格，第4號為小型車及機車停車場，16格小型停車格)。［大眾運輸］搭乘客運：自三峽搭乘臺北客運【807】三峽--滿月圓: 平日『三峽一站發車時間』05:20、07:00、09:30、12:00、15:00、17:30。        『滿月圓發車時間』06:05、07:45、10:15、12:45、15:45、18:10。例假日『三峽一站發車時間』06:00、08:30、11:00、14:30、17:30。            『滿月圓發車時間』06:45、09:10、11:45、15:15、18:10。臺北客運三峽一站電話02-26711914，往滿月圓第2停車場，下車沿蚋仔溪生態步道步行約30分鐘即可到達售票站。",
+      "UpdateTime": "2026-12-18T12:20:15+08:00",
+      "VisitDuration": null,
+      "WebsiteUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200001"
+    },
+    {
+      "AlternateNames": [],
+      "AssetsClass": null,
+      "AttractionClasses": [
+        16
+      ],
+      "AttractionID": "Attraction_345040000G_000003",
+      "AttractionName": "內洞國家森林遊樂區",
+      "Description": "瀑聲隆隆，依山傍水的蕨類樂園，小巧精緻的內洞國家森林遊樂區，是南勢溪上游一個享受寧靜與綠意的好所在。  距新店約50分鐘，內洞可說是大台北地區交通最方便的國家森林遊樂區，海拔在230~1500公尺之間，被內洞溪流貫，潮濕而溫暖，是名副其實的蕨類樂園：光觀瀑步道的短短數百公尺，就能發現將近65種蕨類，包括稀有的垂枝馬尾杉與藤蕨等，都是大樹身上附生的嬌客。而這裡舊稱「娃娃谷」，相傳是因為蛙類眾多，在夜裡暢鳴的聲響迴盪山谷而得，步道旁的水溝就有機會見到青蛙的身影喔！  內洞瀑布是遊樂區的主角，在觀瀑步道終點，有著二層不同的風貌帶給遊人們多元享受，與暢快的負離子芬芳。炎炎夏日，不妨從悶熱的都市出走，到內洞國家森林遊樂區享受一個清涼的午後森林浴吧！",
+      "Facilities": [],
+      "FeeInfo": "",
+      "Geometry": null,
+      "Images": [
+        {
+          "Description": "照片提供｜高榕翎",
+          "Height": null,
+          "Keywords": [],
+          "Name": "羅好壩",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200002/DSCN9298.jpg",
+          "Width": null
+        },
+        {
+          "Description": "照片提供｜高榕翎",
+          "Height": null,
+          "Keywords": [],
+          "Name": "內洞國家森林遊樂區步道",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200002/DSCN9300.jpg",
+          "Width": null
+        },
+        {
+          "Description": "照片提供｜新竹分署",
+          "Height": null,
+          "Keywords": [],
+          "Name": "羅好霸水庫",
+          "URL": "https://recreation.forest.gov.tw/Files/Forest/RA/photo/album/0200002/01_%E7%BE%85%E5%A5%BD%E9%9C%B8%E6%B0%B4%E5%BA%AB.JPG",
+          "Width": null
+        }
+      ],
+      "IsAccessibleForFree": null,
+      "IsPublicAccess": 1,
+      "LocatedCities": [],
+      "MapURLs": [],
+      "Organizations": [],
+      "ParkingInfo": "小型車：免收費，停車場收費時間:平日自上午7時至下午6時，假日自上午6時至下午6時。第1小時收費新台幣30元，第2小時起收費新台幣20元，當日最高新台幣100元。",
+      "PaymentMethods": [],
+      "PositionLat": 24.8344256073007,
+      "PositionLon": 121.526139930759,
+      "PostalAddress": {
+        "City": "新北市",
+        "CityCode": "65000",
+        "StreetAddress": "信賢里娃娃谷46號",
+        "Town": "烏來區",
+        "TownCode": "65000290",
+        "ZipCode": "233"
+      },
+      "Remarks": "",
+      "ReservationURLs": [
+        "https://forestpass.welcometw.com/tour/listAll?category=dgw"
+      ],
+      "SameAsURLs": [],
+      "ServiceStatus": 1,
+      "ServiceTimeInfo": "",
+      "SocialMediaURLs": [
+        {
+          "Class": null,
+          "Description": null,
+          "Keywords": [],
+          "Name": "內洞國家森林遊樂區",
+          "Tags": [],
+          "URL": "https://youtu.be/aMOf9K5CHDk"
+        }
+      ],
+      "Tags": [
+        "國家森林遊樂區",
+        "溪流",
+        "賞蛙"
+      ],
+      "Telephones": [
+        {
+          "Ext": null,
+          "Tel": "(02)26617358"
+        }
+      ],
+      "TrafficInfo": "國道3號→新店交流道→省道台9線→新店→烏來→信賢區→內洞。［大眾運輸］搭乘計程車(烏來台車-內洞國家森林遊樂區)(車程約16分鐘)：建議可於「烏來轉運站」或「烏來台車站入口處」前方之「計程車處」搭乘計程車至內洞國家森林遊樂區1.從「烏來轉運站」搭乘計程車至內洞國家森林遊樂區搭乘費用425元2.從「烏來台車站入口處(纜車站)」至內洞國家森林遊樂區搭乘費用285元◎大臺北地區計程車新運價依新北市政府公告為主 (連結網址https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=6de3731612ab144a8911537a2a34e600#)［大眾運輸］搭客運再步行或搭乘計程車至內洞國家森林遊樂區：搭乘新店客運849公車可於「烏來轉運站」下車，步行約6.8公里約1小時30分抵達內洞園區。",
+      "UpdateTime": "2026-12-18T12:20:15+08:00",
+      "VisitDuration": null,
+      "WebsiteUrl": "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200002"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "LocationCity": "臺北市",
+    "LocationCityCode": "TPE",
+    "LocationTown": "南港區",
+    "LocationTownCode": "63000090",
+    "OperatorID": "THSR",
+    "StationAddress": "台北市南港區南港路一段313號",
+    "StationCode": "NAK",
+    "StationID": "0990",
+    "StationName": {
+      "En": "Nangang",
+      "Ja": "南港",
+      "Ko": "난강",
+      "Zh_tw": "南港"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqx0zs6",
+      "PositionLat": 25.053704,
+      "PositionLon": 121.60709
+    },
+    "StationUID": "THSR-0990",
+    "UpdateTime": "2023-10-17T00:00:00+08:00",
+    "VersionID": 2
+  },
+  {
+    "LocationCity": "臺北市",
+    "LocationCityCode": "TPE",
+    "LocationTown": "中正區",
+    "LocationTownCode": "63000050",
+    "OperatorID": "THSR",
+    "StationAddress": "台北市北平西路3號",
+    "StationCode": "TPE",
+    "StationID": "1000",
+    "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Ko": "타이페이",
+      "Zh_tw": "台北"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmpvcq",
+      "PositionLat": 25.04767,
+      "PositionLon": 121.516983
+    },
+    "StationUID": "THSR-1000",
+    "UpdateTime": "2023-10-17T00:00:00+08:00",
+    "VersionID": 2
+  },
+  {
+    "LocationCity": "新北市",
+    "LocationCityCode": "NWT",
+    "LocationTown": "板橋區",
+    "LocationTownCode": "65000010",
+    "OperatorID": "THSR",
+    "StationAddress": "新北市板橋區縣民大道二段7號",
+    "StationCode": "BAC",
+    "StationID": "1010",
+    "StationName": {
+      "En": "Banqiao",
+      "Ja": "板橋",
+      "Ko": "반차오",
+      "Zh_tw": "板橋"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqq7cxnr",
+      "PositionLat": 25.014214,
+      "PositionLon": 121.4638
+    },
+    "StationUID": "THSR-1010",
+    "UpdateTime": "2023-10-17T00:00:00+08:00",
+    "VersionID": 2
+  }
+]

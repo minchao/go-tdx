@@ -1,0 +1,5 @@
+package: air
+output: basic/air/v2/air.gen.go
+generate:
+  models: true
+  client: true

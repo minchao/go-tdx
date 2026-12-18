@@ -1,0 +1,68 @@
+[
+  {
+    "AuthorityID": "TPE",
+    "BikesCapacity": 31,
+    "ServiceType": 2,
+    "SrcUpdateTime": "2026-12-19T02:51:03+08:00",
+    "StationAddress": {
+      "En": "No. 23, Zhengzhou Rd.",
+      "Zh_tw": "鄭州路23號(旁)"
+    },
+    "StationID": "500103037",
+    "StationName": {
+      "En": "YouBike2.0_Tai Yuan Guang Chang",
+      "Zh_tw": "YouBike2.0_太原廣場"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqt0h63",
+      "PositionLat": 25.04925,
+      "PositionLon": 121.51468
+    },
+    "StationUID": "TPE500103037",
+    "UpdateTime": "2026-12-19T02:52:32+08:00"
+  },
+  {
+    "AuthorityID": "TPE",
+    "BikesCapacity": 20,
+    "ServiceType": 2,
+    "SrcUpdateTime": "2026-12-19T02:51:03+08:00",
+    "StationAddress": {
+      "En": "No. 45, Huayin St. (Opposite)",
+      "Zh_tw": "華陰街45號(對面)"
+    },
+    "StationID": "500103051",
+    "StationName": {
+      "En": "YouBike2.0_Taipei Bus Station (Huayin St.)",
+      "Zh_tw": "YouBike2.0_臺北轉運站(華陰街)"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqt0pe1",
+      "PositionLat": 25.04937,
+      "PositionLon": 121.51914
+    },
+    "StationUID": "TPE500103051",
+    "UpdateTime": "2026-12-19T02:52:32+08:00"
+  },
+  {
+    "AuthorityID": "TPE",
+    "BikesCapacity": 38,
+    "ServiceType": 2,
+    "SrcUpdateTime": "2026-12-19T02:51:03+08:00",
+    "StationAddress": {
+      "En": "Sec. 1, Chengde Rd. & Zhengzhou Rd. (Under  Elevated Bridge)",
+      "Zh_tw": "承德路一段/鄭州路口(市民高架下)"
+    },
+    "StationID": "500103059",
+    "StationName": {
+      "En": "YouBike2.0_Chengde Rd. & Zhengzhou Rd.  Intersection",
+      "Zh_tw": "YouBike2.0_承德鄭州路口(市民高架下)"
+    },
+    "StationPosition": {
+      "GeoHash": "wsqqmpvry",
+      "PositionLat": 25.04879,
+      "PositionLon": 121.51626
+    },
+    "StationUID": "TPE500103059",
+    "UpdateTime": "2026-12-19T02:52:32+08:00"
+  }
+]

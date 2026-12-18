@@ -1,0 +1,5 @@
+package: rail
+output: advanced/rail/v2/rail.gen.go
+generate:
+  models: true
+  client: true

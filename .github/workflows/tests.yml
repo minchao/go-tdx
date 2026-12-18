@@ -1,58 +1,62 @@
 name: tests
+
 on:
-  push: { }
-  pull_request: { }
-  workflow_dispatch: { }
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
 
 jobs:
   lint:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v2
-      - uses: golangci/golangci-lint-action@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          version: v1.45
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+        with:
+          version: latest
 
   commitlint:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: wagoid/commitlint-github-action@v2
+          persist-credentials: false
+      - uses: wagoid/commitlint-github-action@b948419dd99f3fd78a6548d48f94e3df7f6bf3ed # v6.2.1
 
   test:
     strategy:
       matrix:
-        go-version:
-          - 1.x
-          - 1.18.x
-        platform: [ ubuntu-latest ]
-    runs-on: ${{ matrix.platform }}
-
+        go-version: [stable, oldstable]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      # Test with the Go version of the matrix, not the toolchain in go.mod.
+      GOTOOLCHAIN: local
     steps:
-      - uses: actions/setup-go@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: ${{ matrix.go-version }}
-      - uses: actions/checkout@v2
-
-      - name: Cache go modules
-        uses: actions/cache@v2
-        with:
-          path: ~/go/pkg/mod
-          key: ${{ runner.os }}-go-${{ hashFiles('**/go.sum') }}
-          restore-keys: |
-            ${{ runner.os }}-go-
-
-      - run: go mod download
-
-      - uses: minchao/setup-go-swagger@v1
-        with:
-          version: v0.29.0
-
-      - run: make validate
+      - run: go build ./...
+      - run: go vet ./...
       - run: make test
-      - run: make test-integration
-        env:
-          APP_ID: ${{ secrets.APP_ID }}
-          APP_KEY: ${{ secrets.APP_KEY }}
+      - name: Check that the generated code is up to date
+        run: |
+          make generate
+          git diff --exit-code

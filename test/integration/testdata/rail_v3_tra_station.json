@@ -1,0 +1,63 @@
+{
+  "AuthorityCode": "TRA",
+  "SrcUpdateInterval": -1,
+  "SrcUpdateTime": "2026-12-18T04:00:00+08:00",
+  "Stations": [
+    {
+      "StationAddress": "203001基隆市中山區中山一路 16 之 1 號",
+      "StationClass": "1",
+      "StationID": "0900",
+      "StationName": {
+        "En": "Keelung",
+        "Ja": "基隆",
+        "Kr": "지롱",
+        "Zh_tw": "基隆"
+      },
+      "StationPhone": "02-24263743",
+      "StationPosition": {
+        "PositionLat": 25.13191,
+        "PositionLon": 121.73837
+      },
+      "StationUID": "TRA-0900",
+      "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/0900"
+    },
+    {
+      "StationAddress": "200006基隆市仁愛區德厚里龍安街 206 號",
+      "StationClass": "4",
+      "StationID": "0910",
+      "StationName": {
+        "En": "Sankeng",
+        "Ja": "三坑",
+        "Kr": "산컹",
+        "Zh_tw": "三坑"
+      },
+      "StationPhone": "02-24230289",
+      "StationPosition": {
+        "PositionLat": 25.12305,
+        "PositionLon": 121.74202
+      },
+      "StationUID": "TRA-0910",
+      "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/0910"
+    },
+    {
+      "StationAddress": "205001基隆市暖暖區八南里八堵路 142 號",
+      "StationClass": "2",
+      "StationID": "0920",
+      "StationName": {
+        "En": "Badu",
+        "Ja": "八堵",
+        "Kr": "바두",
+        "Zh_tw": "八堵"
+      },
+      "StationPhone": "02-24560841",
+      "StationPosition": {
+        "PositionLat": 25.10838,
+        "PositionLon": 121.72904
+      },
+      "StationUID": "TRA-0920",
+      "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/0920"
+    }
+  ],
+  "UpdateInterval": 14400,
+  "UpdateTime": "2026-12-18T06:01:41+08:00"
+}

@@ -1,0 +1,225 @@
+[
+  {
+    "AuthorityID": "004",
+    "BusRouteType": 11,
+    "City": "Taipei",
+    "CityCode": "TPE",
+    "DepartureStopNameEn": "Banqiao",
+    "DepartureStopNameZh": "板橋",
+    "DestinationStopNameEn": "Ximen",
+    "DestinationStopNameZh": "西門",
+    "HasSubRoutes": true,
+    "Operators": [
+      {
+        "OperatorCode": "TaipeiBus",
+        "OperatorID": "100",
+        "OperatorName": {
+          "En": "Taipei Bus Co., Ltd.",
+          "Zh_tw": "臺北客運"
+        },
+        "OperatorNo": "1407"
+      }
+    ],
+    "ProviderID": "045",
+    "RouteID": "10132",
+    "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100023400",
+    "RouteName": {
+      "En": "234",
+      "Zh_tw": "234"
+    },
+    "RouteUID": "TPE10132",
+    "SubRoutes": [
+      {
+        "Direction": 0,
+        "FirstBusTime": "0510",
+        "HolidayFirstBusTime": "0510",
+        "HolidayLastBusTime": "2220",
+        "LastBusTime": "2220",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "101320",
+        "SubRouteName": {
+          "En": "234",
+          "Zh_tw": "234"
+        },
+        "SubRouteUID": "TPE101320"
+      },
+      {
+        "Direction": 1,
+        "FirstBusTime": "0510",
+        "HolidayFirstBusTime": "0510",
+        "HolidayLastBusTime": "2220",
+        "LastBusTime": "2220",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "101320",
+        "SubRouteName": {
+          "En": "234",
+          "Zh_tw": "234"
+        },
+        "SubRouteUID": "TPE101320"
+      }
+    ],
+    "TicketPriceDescriptionEn": "1 segment",
+    "TicketPriceDescriptionZh": "一段票",
+    "UpdateTime": "2026-12-18T22:12:43+08:00",
+    "VersionID": 8582
+  },
+  {
+    "AuthorityID": "004",
+    "BusRouteType": 11,
+    "City": "Taipei",
+    "CityCode": "TPE",
+    "DepartureStopNameEn": "Xindian",
+    "DepartureStopNameZh": "新店",
+    "DestinationStopNameEn": "Taipei City Hall",
+    "DestinationStopNameZh": "臺北市政府",
+    "FareBufferZoneDescriptionZh": "景美女中-石壁坑",
+    "HasSubRoutes": true,
+    "Operators": [
+      {
+        "OperatorCode": "TaipeiBus",
+        "OperatorID": "100",
+        "OperatorName": {
+          "En": "Taipei Bus Co., Ltd.",
+          "Zh_tw": "臺北客運"
+        },
+        "OperatorNo": "1407"
+      }
+    ],
+    "ProviderID": "045",
+    "RouteID": "10142",
+    "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0113000100",
+    "RouteName": {
+      "En": "Nanhuan Metro Bus",
+      "Zh_tw": "南環幹線"
+    },
+    "RouteUID": "TPE10142",
+    "SubRoutes": [
+      {
+        "Direction": 0,
+        "FirstBusTime": "0525",
+        "HolidayFirstBusTime": "0525",
+        "HolidayLastBusTime": "2230",
+        "LastBusTime": "2230",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "10142",
+        "SubRouteName": {
+          "En": "Nanhuan",
+          "Zh_tw": "南環幹線調度站發車"
+        },
+        "SubRouteUID": "TPE10142"
+      },
+      {
+        "Direction": 1,
+        "FirstBusTime": "0525",
+        "HolidayFirstBusTime": "0525",
+        "HolidayLastBusTime": "2230",
+        "LastBusTime": "2230",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "10142",
+        "SubRouteName": {
+          "En": "Nanhuan",
+          "Zh_tw": "南環幹線調度站發車"
+        },
+        "SubRouteUID": "TPE10142"
+      },
+      {
+        "Direction": 0,
+        "FirstBusTime": "0525",
+        "HolidayFirstBusTime": "0525",
+        "HolidayLastBusTime": "2230",
+        "LastBusTime": "2230",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "157758",
+        "SubRouteName": {
+          "En": "Nanhuan",
+          "Zh_tw": "南環幹線捷運新店站發車"
+        },
+        "SubRouteUID": "TPE157758"
+      }
+    ],
+    "TicketPriceDescriptionEn": "2 segments",
+    "TicketPriceDescriptionZh": "兩段票",
+    "UpdateTime": "2026-12-18T22:12:43+08:00",
+    "VersionID": 8582
+  },
+  {
+    "AuthorityID": "004",
+    "BusRouteType": 11,
+    "City": "Taipei",
+    "CityCode": "TPE",
+    "DepartureStopNameEn": "China University of Science and Tec.",
+    "DepartureStopNameZh": "中華科技大學",
+    "DestinationStopNameEn": "Dongyuan",
+    "DestinationStopNameZh": "東園",
+    "FareBufferZoneDescriptionEn": "Yucheng Elementary School－Raohe St. Tourist Market(Bade)",
+    "FareBufferZoneDescriptionZh": "玉成國小－饒河街觀光夜市(八德)",
+    "HasSubRoutes": true,
+    "Operators": [
+      {
+        "OperatorCode": "TaipeiBus",
+        "OperatorID": "100",
+        "OperatorName": {
+          "En": "Taipei Bus Co., Ltd.",
+          "Zh_tw": "臺北客運"
+        },
+        "OperatorNo": "1407"
+      }
+    ],
+    "ProviderID": "045",
+    "RouteID": "10181",
+    "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100020500",
+    "RouteName": {
+      "En": "205",
+      "Zh_tw": "205"
+    },
+    "RouteUID": "TPE10181",
+    "SubRoutes": [
+      {
+        "Direction": 0,
+        "FirstBusTime": "0530",
+        "HolidayFirstBusTime": "0530",
+        "HolidayLastBusTime": "2210",
+        "LastBusTime": "2210",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "101810",
+        "SubRouteName": {
+          "En": "205",
+          "Zh_tw": "205"
+        },
+        "SubRouteUID": "TPE101810"
+      },
+      {
+        "Direction": 1,
+        "FirstBusTime": "0530",
+        "HolidayFirstBusTime": "0530",
+        "HolidayLastBusTime": "2210",
+        "LastBusTime": "2210",
+        "OperatorIDs": [
+          "100"
+        ],
+        "SubRouteID": "101810",
+        "SubRouteName": {
+          "En": "205",
+          "Zh_tw": "205"
+        },
+        "SubRouteUID": "TPE101810"
+      }
+    ],
+    "TicketPriceDescriptionEn": "2 segments",
+    "TicketPriceDescriptionZh": "兩段票",
+    "UpdateTime": "2026-12-18T22:12:43+08:00",
+    "VersionID": 8582
+  }
+]

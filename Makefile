@@ -1,48 +1,36 @@
-SHELL=/bin/bash -o pipefail
+# The oapi-codegen version determines the generated code, so it is pinned.
+# The linters run at whatever version is installed (actionlint: the latest).
+OAPI_CODEGEN_VERSION := v2.9.0
 
-SPECS=$$(find . -maxdepth 1 -type f -name "oas.*")
+.DEFAULT_GOAL := help
 
-.PHONY: help
+.PHONY: help spec generate lint lint-actions test test-integration
+
 ## help: print this help message
 help:
-	@echo "Usage:"
-	@sed -n 's/^##//p' ${MAKEFILE_LIST} | column -t -s ':' |  sed -e 's/^/ /'
+	@sed -n 's/^## //p' $(MAKEFILE_LIST) | column -t -s ':'
 
-.PHONY: spec
-## spec: fetch all openapi specifications
+## spec: download and fix the TDX OpenAPI specifications
 spec:
-	go run spec/main.go
+	go run ./spec
 
-.PHONY: validate
-## validate: validate the openapi specifications
-validate:
-	@for SPEC in ${SPECS}; do \
-		echo "Specification: $${SPEC}"; \
-		swagger validate $${SPEC} --skip-warnings --stop-on-error; \
-	done
-
-.PHONY: generate
-## generate: generate the go client library
+## generate: generate the client packages from the specifications
 generate:
-	@for SPEC in ${SPECS}; do \
-		IFS='.' read -r -a substrings <<< "$${SPEC}"; \
-		CLIENT_DIR="./$${substrings[2]}/$${substrings[3]}"; \
-		rm -r "$${CLIENT_DIR}"; \
-		mkdir -p "$${CLIENT_DIR}"; \
-        swagger generate client -f "$${SPEC}" -t "$${CLIENT_DIR}"; \
-	done
+	OAPI_CODEGEN_VERSION=$(OAPI_CODEGEN_VERSION) go generate ./...
 
-.PHONY: lint
-## lint: run linters
+## lint: run golangci-lint
 lint:
 	golangci-lint run ./...
 
-.PHONY: test
+## lint-actions: lint the GitHub Actions workflows
+lint-actions:
+	go run github.com/rhysd/actionlint/cmd/actionlint@latest
+	zizmor .github/workflows
+
 ## test: run unit tests
 test:
-	go test -v ./pkg/...
+	go test ./...
 
-.PHONY: test-integration
-## test-integration: run integration tests
+## test-integration: run integration tests against the TDX API
 test-integration:
-	go test -v ./test/integration/...
+	go test -tags integration ./test/integration/...

@@ -1,0 +1,5 @@
+package: opendata
+output: tourism/opendata/v2/opendata.gen.go
+generate:
+  models: true
+  client: true

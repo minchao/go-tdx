@@ -1,0 +1,5 @@
+package: common
+output: basic/common/v2/common.gen.go
+generate:
+  models: true
+  client: true

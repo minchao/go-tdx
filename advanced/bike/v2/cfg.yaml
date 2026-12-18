@@ -1,0 +1,5 @@
+package: bike
+output: advanced/bike/v2/bike.gen.go
+generate:
+  models: true
+  client: true

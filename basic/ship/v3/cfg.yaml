@@ -1,0 +1,5 @@
+package: ship
+output: basic/ship/v3/ship.gen.go
+generate:
+  models: true
+  client: true

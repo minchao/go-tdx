@@ -1,0 +1,5 @@
+package: bus
+output: basic/bus/v2/bus.gen.go
+generate:
+  models: true
+  client: true
