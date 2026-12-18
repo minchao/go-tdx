@@ -1,0 +1,4618 @@
+{
+  "components": {
+    "schemas": {
+      "PTX.Model.Air.POCO.V2.News": {
+        "additionalProperties": false,
+        "description": "最新消息資訊",
+        "properties": {
+          "AirlineID": {
+            "description": "航空公司 IATA 國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "AirportID": {
+            "description": "機場 IATA 國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportID"
+            }
+          },
+          "AttachmentURL": {
+            "description": "附件網址連結",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AttachmentURL"
+            }
+          },
+          "ContactName": {
+            "description": "聯絡人",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ContactName"
+            }
+          },
+          "ContactPhone": {
+            "description": "連絡電話",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ContactPhone"
+            }
+          },
+          "Department": {
+            "description": "發布單位",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Department"
+            }
+          },
+          "Description": {
+            "description": "內容描述",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Description"
+            }
+          },
+          "EndTime": {
+            "description": "當筆消息的公告結束日期時間 ISO8601 格式(yyyy-MM-ddTHH:mm:sszzz)",
+            "nullable": true,
+            "type": "string"
+          },
+          "Language": {
+            "description": "語系\nZh_tw: 中文;\nEn: 英文;\nZh_cn: 中文簡體;\nJa: 日文;\nKo: 韓文",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Language"
+            }
+          },
+          "NewsCategory": {
+            "description": "消息類別\n1：最新消息(預設)\n2：營運資訊(如航空公司時刻表、班次、票價、活動等營運相關訊息)\n3：通阻資訊(如天候因素、異常事件等導致發生營運中斷之相關訊息)\n99：其他",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "NewsID": {
+            "description": "消息代碼",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "NewsID"
+            }
+          },
+          "NewsURL": {
+            "description": "消息網址連結",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "NewsURL"
+            }
+          },
+          "PublishTime": {
+            "description": "當筆消息的發布日期時間 ISO8601 格式(yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "StartTime": {
+            "description": "當筆消息的公告起始日期時間 ISO8601 格式(yyyy-MM-ddTHH:mm:sszzz)",
+            "nullable": true,
+            "type": "string"
+          },
+          "Title": {
+            "description": "消息標題",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Title"
+            }
+          },
+          "UpdateTime": {
+            "description": "當筆訊息的更新日期時間 ISO8601 格式(yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "ContactName",
+          "ContactPhone",
+          "Department",
+          "Description",
+          "Language",
+          "NewsID",
+          "PublishTime",
+          "Title",
+          "UpdateTime"
+        ],
+        "title": "News",
+        "type": "object",
+        "xml": {
+          "name": "News"
+        }
+      },
+      "PTX.Model.Air.POCO.V2.News10": {
+        "$ref": "#/components/schemas/PTX.Model.Air.POCO.V2.News"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Airline": {
+        "additionalProperties": false,
+        "description": "航空公司資料",
+        "properties": {
+          "AirlineAddress": {
+            "description": "航空公司地址",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineAddress"
+            }
+          },
+          "AirlineEmail": {
+            "description": "航空公司電子信箱",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineEmail"
+            }
+          },
+          "AirlineIATA": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineIATA"
+            }
+          },
+          "AirlineICAO": {
+            "description": "航空公司ICAO國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineICAO"
+            }
+          },
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "AirlineName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "航空公司名稱",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "AirlineNameAlias": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "航空公司簡稱",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "AirlineNationality": {
+            "description": "航空公司國籍",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineNationality"
+            }
+          },
+          "AirlinePhone": {
+            "description": "航空公司聯繫電話",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlinePhone"
+            }
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "VersionID": {
+            "description": "資料版本編號",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "AirlineName",
+          "AirlineNameAlias",
+          "UpdateTime",
+          "VersionID"
+        ],
+        "title": "Airline",
+        "type": "object",
+        "xml": {
+          "name": "Airline"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Airport": {
+        "additionalProperties": false,
+        "description": "機場資料",
+        "properties": {
+          "AirportAddress": {
+            "description": "機場地址",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportAddress"
+            }
+          },
+          "AirportCityName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "機場所屬城市",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "AirportIATA": {
+            "description": "機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportIATA"
+            }
+          },
+          "AirportICAO": {
+            "description": "機場ICAO國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportICAO"
+            }
+          },
+          "AirportID": {
+            "description": "機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportID"
+            }
+          },
+          "AirportName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "機場中文名稱",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "AirportNationality": {
+            "description": "機場國籍",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportNationality"
+            }
+          },
+          "AirportPhone": {
+            "description": "機場聯繫電話",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportPhone"
+            }
+          },
+          "AirportPosition": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.PointType"
+              }
+            ],
+            "description": "機場位置",
+            "nullable": true,
+            "title": "PointType",
+            "xml": {
+              "name": "PointType"
+            }
+          },
+          "AuthorityID": {
+            "description": "業管機關代碼(流水號)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AuthorityID"
+            }
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "VersionID": {
+            "description": "資料版本編號",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "AirportCityName",
+          "AirportID",
+          "AirportName",
+          "AirportPosition",
+          "UpdateTime",
+          "VersionID"
+        ],
+        "title": "Airport",
+        "type": "object",
+        "xml": {
+          "name": "Airport"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Airport0": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airport"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Airport_FIDS": {
+        "additionalProperties": false,
+        "description": "航班顯示資料(以機場角度)",
+        "properties": {
+          "AirportID": {
+            "description": "機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportID"
+            }
+          },
+          "FIDSArrival": {
+            "description": "抵達航班顯示資料",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSArrival"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "FIDSDeparture": {
+            "description": "出發航班顯示資料",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSDeparture"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AirportID",
+          "FIDSArrival",
+          "FIDSDeparture",
+          "UpdateTime"
+        ],
+        "title": "Airport_FIDS",
+        "type": "object",
+        "xml": {
+          "name": "Airport_FIDS"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Airport_FIDS4": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airport_FIDS"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.CodeShare": {
+        "additionalProperties": false,
+        "description": "共用班號",
+        "properties": {
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "FlightNumber": {
+            "description": "航機班號(不包含航空公司的AirlineID，僅有班號數字)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          }
+        },
+        "required": [
+          "AirlineID",
+          "FlightNumber"
+        ],
+        "title": "CodeShare",
+        "type": "object",
+        "xml": {
+          "name": "CodeShare"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.DailyFlightSchedule": {
+        "additionalProperties": false,
+        "description": "航空每日飛行班表資料",
+        "properties": {
+          "AirFlightType": {
+            "description": "航班種類 : [-2:'特殊',1:'國際',2:'國內',3:'兩岸',4:'國際包機',5:'國內包機',6:'兩岸包機']",
+            "format": "int32",
+            "nullable": true,
+            "title": "Int32",
+            "type": "integer"
+          },
+          "AirRouteID": {
+            "description": "航線代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirRouteID"
+            }
+          },
+          "AircraftType": {
+            "description": "主要機型代號(IATA)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AircraftType"
+            }
+          },
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "ArrivalAirport": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Airport"
+              }
+            ],
+            "description": "目的地機場",
+            "nullable": true,
+            "title": "Airport",
+            "xml": {
+              "name": "Airport"
+            }
+          },
+          "ArrivalTime": {
+            "description": "抵達目的地機場時間，以當地時間 HH:mm 表示，跨日以「+1」表示",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalTime"
+            }
+          },
+          "CodeShares": {
+            "description": "航班共用班號",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.CodeShare"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "DepartureAirport": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Airport"
+              }
+            ],
+            "description": "起點機場",
+            "nullable": true,
+            "title": "Airport",
+            "xml": {
+              "name": "Airport"
+            }
+          },
+          "DepartureTime": {
+            "description": "起飛時間，以當地時間 HH:mm 表示，跨日以「+1」表示",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureTime"
+            }
+          },
+          "FlightDate": {
+            "description": "航班日期，格式為 yyyy-MM-dd",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightDate"
+            }
+          },
+          "FlightDistance": {
+            "description": "航線航段飛航哩程(哩)",
+            "format": "float",
+            "nullable": true,
+            "type": "number"
+          },
+          "FlightNumber": {
+            "description": "班機號碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          },
+          "FlightRemark": {
+            "description": "班次註記，其中：X:班次取消, S:共用班號, 空白:一般班次",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightRemark"
+            }
+          },
+          "IsCargo": {
+            "description": "是否為全貨機 : [0:'否',1:'是']",
+            "format": "int32",
+            "nullable": true,
+            "title": "Int32",
+            "type": "integer"
+          },
+          "LoadCapacity": {
+            "description": "負載容量噸數(噸)",
+            "format": "float",
+            "nullable": true,
+            "type": "number"
+          },
+          "SeatCapacity": {
+            "description": "可售最大座位數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "SecondaryAircraftTypes": {
+            "description": "次要機型",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.SecondaryAircraftType"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "SrcUpdateTime": {
+            "description": "來源端平台資料更新時間 (ISO8601 格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "TransitAirports": {
+            "description": "中繼機場資料",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.TransitAirport"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "UpdateTime": {
+            "description": "本平台資料更新時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AircraftType",
+          "AirlineID",
+          "AirRouteID",
+          "ArrivalAirport",
+          "ArrivalTime",
+          "DepartureAirport",
+          "DepartureTime",
+          "FlightDate",
+          "FlightNumber",
+          "FlightRemark",
+          "SrcUpdateTime",
+          "UpdateTime"
+        ],
+        "title": "DailyFlightSchedule",
+        "type": "object",
+        "xml": {
+          "name": "DailyFlightSchedule"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.DailyFlightSchedule7": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.DailyFlightSchedule"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Embedded.Airport": {
+        "additionalProperties": false,
+        "description": "機場資訊",
+        "properties": {
+          "AirportID": {
+            "description": "機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportID"
+            }
+          },
+          "AirportName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "機場名稱",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          }
+        },
+        "required": [
+          "AirportID",
+          "AirportName"
+        ],
+        "title": "Airport",
+        "type": "object",
+        "xml": {
+          "name": "Airport"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Embedded.CabinSeat": {
+        "additionalProperties": false,
+        "description": "艙等座位資訊",
+        "properties": {
+          "CabinClass": {
+            "description": "艙等 : [1:'頭等艙',2:'商務艙',3:'豪華經濟艙',4:'經濟艙']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "SeatStatus": {
+            "description": "艙等售票狀態 : [1:'尚有空位',2:'座位有限(小於 5 位)',3:'無座位']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "SoldSeats": {
+            "description": "艙等已售座位數",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "TotalSeats": {
+            "description": "艙等客位數",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "CabinClass",
+          "SeatStatus",
+          "SoldSeats",
+          "TotalSeats"
+        ],
+        "title": "CabinSeat",
+        "type": "object",
+        "xml": {
+          "name": "CabinSeat"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Embedded.CodeShare": {
+        "additionalProperties": false,
+        "description": "航班共用班號資訊",
+        "properties": {
+          "FlightNumber": {
+            "description": "班機號碼",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          }
+        },
+        "required": [
+          "FlightNumber"
+        ],
+        "title": "CodeShare",
+        "type": "object",
+        "xml": {
+          "name": "CodeShare"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Embedded.Fare": {
+        "additionalProperties": false,
+        "description": "票價內容",
+        "properties": {
+          "CabinClass": {
+            "description": "艙等 : [1:'頭等艙',2:'商務艙',3:'豪華經濟艙',4:'經濟艙']",
+            "format": "int32",
+            "nullable": true,
+            "title": "Int32",
+            "type": "integer"
+          },
+          "FareClass": {
+            "description": "費率等級 : [1:'成人',2:'學生',3:'孩童',4:'敬老',5:'愛心',6:'愛心孩童',7:'愛心優待/愛心陪伴',8:'軍警',9:'縣府補助愛心',10:'縣府補助愛心陪同',11:'促銷優惠']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "FareName": {
+            "description": "票價名稱",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FareName"
+            }
+          },
+          "Price": {
+            "description": "計費價格(新臺幣)",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "TicketType": {
+            "description": "票種類型 : [1:'一般民眾',2:'離島居民']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "FareClass",
+          "FareName",
+          "Price",
+          "TicketType"
+        ],
+        "title": "Fare",
+        "type": "object",
+        "xml": {
+          "name": "Fare"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Embedded.SecondaryAircraftType": {
+        "additionalProperties": false,
+        "description": "次要機型資訊",
+        "properties": {
+          "AircraftType": {
+            "description": "次要機型代號(IATA)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AircraftType"
+            }
+          },
+          "Priority": {
+            "description": "中次要機型優先順序(由 1 開始)",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "AircraftType",
+          "Priority"
+        ],
+        "title": "SecondaryAircraftType",
+        "type": "object",
+        "xml": {
+          "name": "SecondaryAircraftType"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.Embedded.TransitAirport": {
+        "additionalProperties": false,
+        "description": "中繼機場資訊",
+        "properties": {
+          "ArrivalTime": {
+            "description": "中繼機場到場時間，以當地時間 HH:mm 表示，跨日以「+1」表示",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalTime"
+            }
+          },
+          "DepartureTime": {
+            "description": "中繼機場離場時間，以當地時間 HH:mm 表示，跨日以「+1」表示",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureTime"
+            }
+          },
+          "TransitAirportID": {
+            "description": "中繼機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "TransitAirportID"
+            }
+          },
+          "TransitCause": {
+            "description": "中繼原因",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "TransitCause"
+            }
+          },
+          "TransitSequence": {
+            "description": "中繼資料次序(由 1 開始)",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "ArrivalTime",
+          "DepartureTime",
+          "TransitAirportID",
+          "TransitSequence"
+        ],
+        "title": "TransitAirport",
+        "type": "object",
+        "xml": {
+          "name": "TransitAirport"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.FIDS": {
+        "additionalProperties": false,
+        "description": "航班顯示資料",
+        "properties": {
+          "AcType": {
+            "description": "航空器型號",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AcType"
+            }
+          },
+          "ActualArrivalTime": {
+            "description": "實際抵達時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "ActualDepartureTime": {
+            "description": "實際出發時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "AirRouteType": {
+            "description": "航線種類 : [-2:'特殊',1:'國際',2:'國內',3:'兩岸',4:'國際包機',5:'國內包機',6:'兩岸包機']",
+            "format": "int32",
+            "nullable": true,
+            "title": "Int32",
+            "type": "integer"
+          },
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "ArrivalAirportID": {
+            "description": "目的地機場IATA國際代碼",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalAirportID"
+            }
+          },
+          "ArrivalApron": {
+            "description": "抵達停機坪(僅貨機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalApron"
+            }
+          },
+          "ArrivalGate": {
+            "description": "抵達登機門(僅客機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalGate"
+            }
+          },
+          "ArrivalRemark": {
+            "description": "航班屬性狀態,為該機場觀點的狀態",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalRemark"
+            }
+          },
+          "ArrivalRemarkEn": {
+            "description": "航班屬性狀態(英文)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalRemarkEn"
+            }
+          },
+          "ArrivalTerminal": {
+            "description": "抵達航廈",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalTerminal"
+            }
+          },
+          "BaggageClaim": {
+            "description": "行李轉盤",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "BaggageClaim"
+            }
+          },
+          "CheckCounter": {
+            "description": "報到櫃檯",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "CheckCounter"
+            }
+          },
+          "CodeShare": {
+            "description": "航班共用班號",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "CodeShare"
+            }
+          },
+          "DepartureAirportID": {
+            "description": "起點機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureAirportID"
+            }
+          },
+          "DepartureApron": {
+            "description": "出發停機坪(僅貨機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureApron"
+            }
+          },
+          "DepartureGate": {
+            "description": "出發登機門(僅客機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureGate"
+            }
+          },
+          "DepartureRemark": {
+            "description": "航班屬性狀態,為第三方觀點的狀態(資料來源:民航局)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureRemark"
+            }
+          },
+          "DepartureRemarkEn": {
+            "description": "航班屬性狀態(英文)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureRemarkEn"
+            }
+          },
+          "DepartureTerminal": {
+            "description": "出發航廈",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureTerminal"
+            }
+          },
+          "EstimatedArrivalTime": {
+            "description": "預估抵達時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "EstimatedDepartureTime": {
+            "description": "預估出發時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "FlightDate": {
+            "description": "航班日期(ISO8601格式:yyyy-MM-dd)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "FlightNumber": {
+            "description": "航機班號(不包含航空公司的AirlineID，僅有班號數字)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          },
+          "FlightRemark": {
+            "description": "航班屬性",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightRemark"
+            }
+          },
+          "FlightStatus": {
+            "description": "航班運行狀態,以航班的角度的狀態",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightStatus"
+            }
+          },
+          "FlightStatusEn": {
+            "description": "航班運行狀態(英文)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightStatusEn"
+            }
+          },
+          "FlightStatusPC": {
+            "description": "航班運行狀態百分比(國內線)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightStatusPC"
+            }
+          },
+          "IsCargo": {
+            "description": "是否為貨機",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "ScheduleArrivalTime": {
+            "description": "表訂抵達時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "ScheduleDepartureTime": {
+            "description": "表訂出發時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "ArrivalAirportID",
+          "DepartureAirportID",
+          "FlightDate",
+          "FlightNumber",
+          "UpdateTime"
+        ],
+        "title": "FIDS",
+        "type": "object",
+        "xml": {
+          "name": "FIDS"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.FIDS3": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDS"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.FIDSArrival": {
+        "additionalProperties": false,
+        "description": "抵達航班顯示資料",
+        "properties": {
+          "AcType": {
+            "description": "航空器型號",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AcType"
+            }
+          },
+          "ActualArrivalTime": {
+            "description": "實際抵達時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "AirRouteType": {
+            "description": "航線種類(目前民航局與桃機的FIDS系統都尚未提供此欄位資料) : [-2:'特殊',1:'國際',2:'國內',3:'兩岸',4:'國際包機',5:'國內包機',6:'兩岸包機']",
+            "format": "int32",
+            "nullable": true,
+            "title": "Int32",
+            "type": "integer"
+          },
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "Apron": {
+            "description": "停機坪(僅貨機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Apron"
+            }
+          },
+          "ArrivalAirportID": {
+            "description": "目的地機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalAirportID"
+            }
+          },
+          "ArrivalRemark": {
+            "description": "航班屬性狀態,為該機場觀點的狀態",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalRemark"
+            }
+          },
+          "ArrivalRemarkEn": {
+            "description": "航班屬性狀態(英文)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalRemarkEn"
+            }
+          },
+          "BaggageClaim": {
+            "description": "行李轉盤(到站FIDS可能有「行李轉盤」資訊, 離站FIDS不會有, 貨機則無此資訊)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "BaggageClaim"
+            }
+          },
+          "CheckCounter": {
+            "description": "報到櫃檯(離站FIDS可能有「報到櫃台」資訊, 到站FIDS不會有, 貨機則無此資訊)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "CheckCounter"
+            }
+          },
+          "CodeShare": {
+            "description": "航班共用班號",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "CodeShare"
+            }
+          },
+          "DepartureAirportID": {
+            "description": "起點機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureAirportID"
+            }
+          },
+          "EstimatedArrivalTime": {
+            "description": "預估抵達時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "FlightDate": {
+            "description": "航班日期(ISO8601格式:yyyy-MM-dd)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "FlightNumber": {
+            "description": "航機班號(不包含航空公司的AirlineID，僅有班號數字)",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          },
+          "Gate": {
+            "description": "登機門(僅客機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Gate"
+            }
+          },
+          "IsCargo": {
+            "description": "是否為貨機",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "ScheduleArrivalTime": {
+            "description": "表訂抵達時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "Terminal": {
+            "description": "航廈",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Terminal"
+            }
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "ArrivalAirportID",
+          "DepartureAirportID",
+          "FlightDate",
+          "FlightNumber",
+          "UpdateTime"
+        ],
+        "title": "FIDSArrival",
+        "type": "object",
+        "xml": {
+          "name": "FIDSArrival"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.FIDSArrival2": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSArrival"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.FIDSDeparture": {
+        "additionalProperties": false,
+        "description": "出發航班顯示資料",
+        "properties": {
+          "AcType": {
+            "description": "航空器型號",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AcType"
+            }
+          },
+          "ActualDepartureTime": {
+            "description": "實際出發時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "AirRouteType": {
+            "description": "航線種類(目前民航局與桃機的FIDS系統都尚未提供此欄位資料) : [-2:'特殊',1:'國際',2:'國內',3:'兩岸',4:'國際包機',5:'國內包機',6:'兩岸包機']",
+            "format": "int32",
+            "nullable": true,
+            "title": "Int32",
+            "type": "integer"
+          },
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "Apron": {
+            "description": "停機坪(僅貨機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Apron"
+            }
+          },
+          "ArrivalAirportID": {
+            "description": "目的地機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalAirportID"
+            }
+          },
+          "BaggageClaim": {
+            "description": "行李轉盤(到站FIDS可能有「行李轉盤」資訊, 離站FIDS不會有, 貨機則無此資訊)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "BaggageClaim"
+            }
+          },
+          "CheckCounter": {
+            "description": "報到櫃檯(離站FIDS可能有「報到櫃台」資訊, 到站FIDS不會有, 貨機則無此資訊)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "CheckCounter"
+            }
+          },
+          "CodeShare": {
+            "description": "航班共用班號",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "CodeShare"
+            }
+          },
+          "DepartureAirportID": {
+            "description": "起點機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureAirportID"
+            }
+          },
+          "DepartureRemark": {
+            "description": "航班屬性狀態, ,為該機場觀點的狀態",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureRemark"
+            }
+          },
+          "DepartureRemarkEn": {
+            "description": "航班屬性狀態(英文)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureRemarkEn"
+            }
+          },
+          "EstimatedDepartureTime": {
+            "description": "預估出發時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "FlightDate": {
+            "description": "航班日期(ISO8601格式:yyyy-MM-dd)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "FlightNumber": {
+            "description": "航機班號(不包含航空公司的AirlineID，僅有班號數字)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          },
+          "Gate": {
+            "description": "登機門(僅客機提供)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Gate"
+            }
+          },
+          "IsCargo": {
+            "description": "是否為貨機",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "ScheduleDepartureTime": {
+            "description": "表訂出發時間(ISO8601格式:yyyy-MM-ddTHH:mm)",
+            "nullable": true,
+            "type": "string"
+          },
+          "Terminal": {
+            "description": "航廈",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Terminal"
+            }
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "ArrivalAirportID",
+          "DepartureAirportID",
+          "FlightDate",
+          "FlightNumber",
+          "UpdateTime"
+        ],
+        "title": "FIDSDeparture",
+        "type": "object",
+        "xml": {
+          "name": "FIDSDeparture"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.FIDSDeparture1": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSDeparture"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.GeneralFlightSchedule": {
+        "additionalProperties": false,
+        "description": "航空定期時刻表資料",
+        "properties": {
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "ArrivalAirportID": {
+            "description": "目的地機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalAirportID"
+            }
+          },
+          "ArrivalTime": {
+            "description": "終點機場抵達時間 (格式: HH:mm 當地時間，跨日以+1 表示)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ArrivalTime"
+            }
+          },
+          "CodeShare": {
+            "description": "共用班號",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.CodeShare"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "DepartureAirportID": {
+            "description": "起點機場IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureAirportID"
+            }
+          },
+          "DepartureTime": {
+            "description": "起點機場出發時間 (格式: HH:mm 當地時間，跨日以+1 表示)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "DepartureTime"
+            }
+          },
+          "FlightNumber": {
+            "description": "班機號碼(包含航空公司的AirlineID，結構為AirlineID加上3~4碼航機班號數字；若班號僅有兩碼，其結構會加上0補足三碼，\"AirlineID + 0 + 兩碼班號\")",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          },
+          "Friday": {
+            "description": "週五飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "Monday": {
+            "description": "週一飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "Saturday": {
+            "description": "週六飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "ScheduleEndDate": {
+            "description": "班表結束日期(ISO8601格式:yyyy-MM-dd)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "ScheduleStartDate": {
+            "description": "班表開始日期(ISO8601格式:yyyy-MM-dd)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "Sunday": {
+            "description": "週日飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "Terminal": {
+            "description": "航廈",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Terminal"
+            }
+          },
+          "Thursday": {
+            "description": "週四飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "Tuesday": {
+            "description": "週二飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "VersionID": {
+            "description": "資料版本編號",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "Wednesday": {
+            "description": "週三飛行與否",
+            "title": "Boolean",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "ArrivalAirportID",
+          "ArrivalTime",
+          "DepartureAirportID",
+          "DepartureTime",
+          "FlightNumber",
+          "Friday",
+          "Monday",
+          "Saturday",
+          "ScheduleEndDate",
+          "ScheduleStartDate",
+          "Sunday",
+          "Thursday",
+          "Tuesday",
+          "UpdateTime",
+          "VersionID",
+          "Wednesday"
+        ],
+        "title": "GeneralFlightSchedule",
+        "type": "object",
+        "xml": {
+          "name": "GeneralFlightSchedule"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.GeneralFlightSchedule6": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.GeneralFlightSchedule"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.METAR": {
+        "additionalProperties": false,
+        "properties": {
+          "AirportID": {
+            "description": "機場代碼(IATA)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirportID"
+            }
+          },
+          "AirportName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "機場名稱",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "Ceiling": {
+            "description": "雲冪(含單位)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Ceiling"
+            }
+          },
+          "CityName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "機場所屬城市",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "CountryName": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "國家名稱",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "MetarText": {
+            "description": "機場天氣報告(METAR/SPECI)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "MetarText"
+            }
+          },
+          "MetarTime": {
+            "description": "機場天氣報告時間(地方時)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "MetarTime"
+            }
+          },
+          "ObservationTime": {
+            "description": "觀測時間",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "StationID": {
+            "description": "機場氣象觀測站代碼(ICAO)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "StationID"
+            }
+          },
+          "StationPosition": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.PointType"
+              }
+            ],
+            "description": "機場氣象觀測站座標",
+            "nullable": true,
+            "title": "PointType",
+            "xml": {
+              "name": "PointType"
+            }
+          },
+          "Temperature": {
+            "description": "溫度(含單位)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Temperature"
+            }
+          },
+          "UpdateTime": {
+            "description": "本平台資料更新時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "Visibility": {
+            "description": "盛行能見度(含單位，9999以10公里以上表示)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Visibility"
+            }
+          },
+          "WeatherDescription": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V2.Base.NameType"
+              }
+            ],
+            "description": "天氣描述",
+            "nullable": true,
+            "title": "NameType",
+            "xml": {
+              "name": "NameType"
+            }
+          },
+          "WindDirection": {
+            "description": "風向(含單位)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "WindDirection"
+            }
+          },
+          "WindSpeed": {
+            "description": "風速(含單位)",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "WindSpeed"
+            }
+          }
+        },
+        "required": [
+          "AirportID",
+          "AirportName",
+          "Ceiling",
+          "CityName",
+          "CountryName",
+          "MetarText",
+          "MetarTime",
+          "ObservationTime",
+          "StationID",
+          "StationPosition",
+          "Temperature",
+          "UpdateTime",
+          "Visibility",
+          "WeatherDescription",
+          "WindDirection",
+          "WindSpeed"
+        ],
+        "title": "METAR",
+        "type": "object",
+        "xml": {
+          "name": "METAR"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.METAR5": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.METAR"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.RouteFare": {
+        "additionalProperties": false,
+        "description": "航線票價資料",
+        "properties": {
+          "AirRouteID": {
+            "description": "航線代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirRouteID"
+            }
+          },
+          "AirlineID": {
+            "description": "航空公司 IATA 國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "ArrivalAirport": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Airport"
+              }
+            ],
+            "description": "迄點機場資訊",
+            "nullable": true,
+            "title": "Airport",
+            "xml": {
+              "name": "Airport"
+            }
+          },
+          "DepartureAirport": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Airport"
+              }
+            ],
+            "description": "起點機場資訊",
+            "nullable": true,
+            "title": "Airport",
+            "xml": {
+              "name": "Airport"
+            }
+          },
+          "Fares": {
+            "description": "票價內容",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Fare"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "SrcUpdateTime": {
+            "description": "來源端平台資料更新時間 (ISO8601 格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "本平台資料更新時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "AirRouteID",
+          "ArrivalAirport",
+          "DepartureAirport",
+          "Fares",
+          "SrcUpdateTime",
+          "UpdateTime"
+        ],
+        "title": "RouteFare",
+        "type": "object",
+        "xml": {
+          "name": "RouteFare"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.RouteFare8": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.RouteFare"
+      },
+      "PTX.Service.DTO.Air.Specification.V2.SeatAvailability": {
+        "additionalProperties": false,
+        "description": "航班即時剩餘位動態資料",
+        "properties": {
+          "AirRouteID": {
+            "description": "航線代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirRouteID"
+            }
+          },
+          "AirlineID": {
+            "description": "航空公司IATA國際代碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "AirlineID"
+            }
+          },
+          "ArrivalAirport": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Airport"
+              }
+            ],
+            "description": "迄點機場資訊",
+            "nullable": true,
+            "title": "Airport",
+            "xml": {
+              "name": "Airport"
+            }
+          },
+          "CabinSeats": {
+            "description": "艙等座位資訊",
+            "items": {
+              "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.CabinSeat"
+            },
+            "nullable": true,
+            "title": "Array",
+            "type": "array",
+            "xml": {
+              "name": "List`1"
+            }
+          },
+          "DepartureAirport": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Embedded.Airport"
+              }
+            ],
+            "description": "起點機場資訊",
+            "nullable": true,
+            "title": "Airport",
+            "xml": {
+              "name": "Airport"
+            }
+          },
+          "FlightDate": {
+            "description": "航班日期，格式為 yyyy-MM-dd",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightDate"
+            }
+          },
+          "FlightNumber": {
+            "description": "班機號碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "FlightNumber"
+            }
+          },
+          "SeatStatus": {
+            "description": "機艙售票狀態 : [1:'尚有空位',2:'座位有限(小於 5 位)',3:'無座位']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          },
+          "SoldSeats": {
+            "description": "已售座位數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "TotalSeats": {
+            "description": "機艙客位數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "UpdateTime": {
+            "description": "訊息更新時間",
+            "title": "DateTime",
+            "type": "string"
+          }
+        },
+        "required": [
+          "AirlineID",
+          "AirRouteID",
+          "ArrivalAirport",
+          "DepartureAirport",
+          "FlightDate",
+          "FlightNumber",
+          "SeatStatus",
+          "UpdateTime"
+        ],
+        "title": "SeatAvailability",
+        "type": "object",
+        "xml": {
+          "name": "SeatAvailability"
+        }
+      },
+      "PTX.Service.DTO.Air.Specification.V2.SeatAvailability9": {
+        "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.SeatAvailability"
+      },
+      "PTX.Service.DTO.Shared.Specification.V2.Base.NameType": {
+        "additionalProperties": false,
+        "description": "名稱資料型別",
+        "properties": {
+          "En": {
+            "description": "英文名稱",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "En"
+            }
+          },
+          "Zh_tw": {
+            "description": "中文繁體名稱",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Zh_tw"
+            }
+          }
+        },
+        "title": "NameType",
+        "type": "object",
+        "xml": {
+          "name": "NameType"
+        }
+      },
+      "PTX.Service.DTO.Shared.Specification.V2.Base.PointType": {
+        "additionalProperties": false,
+        "description": "座標資料型別",
+        "properties": {
+          "GeoHash": {
+            "description": "地理空間編碼",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "GeoHash"
+            }
+          },
+          "PositionLat": {
+            "description": "位置緯度(WGS84)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "位置經度(WGS84)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "title": "PointType",
+        "type": "object",
+        "xml": {
+          "name": "PointType"
+        }
+      },
+      "PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth": {
+        "additionalProperties": false,
+        "description": "API服務健康狀態",
+        "properties": {
+          "Inbound": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.Inbound"
+              }
+            ],
+            "description": "本平台資料來源轉入狀態",
+            "nullable": true,
+            "title": "Inbound",
+            "xml": {
+              "name": "Inbound"
+            }
+          },
+          "Outbound": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.Outbound"
+              }
+            ],
+            "description": "本平台API狀態",
+            "nullable": true,
+            "title": "Outbound",
+            "xml": {
+              "name": "Outbound"
+            }
+          },
+          "ServiceID": {
+            "description": "API服務代碼",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ServiceID"
+            }
+          },
+          "ServiceName": {
+            "description": "API服務中文名稱",
+            "minLength": 1,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "ServiceName"
+            }
+          }
+        },
+        "required": [
+          "Inbound",
+          "Outbound",
+          "ServiceID",
+          "ServiceName"
+        ],
+        "title": "DisplayHealth",
+        "type": "object",
+        "xml": {
+          "name": "DisplayHealth"
+        }
+      },
+      "PTX.Service.DTO.Shared.Specification.V3.Base.Inbound": {
+        "additionalProperties": false,
+        "description": "本平台資料來源轉入狀態",
+        "properties": {
+          "CheckTime": {
+            "description": "檢核時間",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "Reason": {
+            "description": "檢核失敗原因",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Reason"
+            }
+          },
+          "Status": {
+            "description": "檢核結果狀態 : [0:'失敗',1:'成功',2:'資料清洗中']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "CheckTime",
+          "Status"
+        ],
+        "title": "Inbound",
+        "type": "object",
+        "xml": {
+          "name": "Inbound"
+        }
+      },
+      "PTX.Service.DTO.Shared.Specification.V3.Base.Outbound": {
+        "additionalProperties": false,
+        "description": "本平台API狀態",
+        "properties": {
+          "CheckTime": {
+            "description": "檢核時間",
+            "title": "DateTime",
+            "type": "string"
+          },
+          "Reason": {
+            "description": "檢核失敗原因",
+            "nullable": true,
+            "title": "String",
+            "type": "string",
+            "xml": {
+              "name": "Reason"
+            }
+          },
+          "Status": {
+            "description": "檢核結果狀態 : [0:'失敗',1:'成功',2:'資料清洗中']",
+            "format": "int32",
+            "title": "Int32",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "CheckTime",
+          "Status"
+        ],
+        "title": "Outbound",
+        "type": "object",
+        "xml": {
+          "name": "Outbound"
+        }
+      }
+    },
+    "securitySchemes": {
+      "TDX": {
+        "description": "TDX會員可至【會員專區-資料服務-服務金鑰】功能頁面，從預設金鑰(或建立新的金鑰)取得Client Id和Client Secret資訊，分別輸入至下方client_id和client_secret欄位、按下Authorize按鈕，即可開始於Swagger介面呼叫TDX API。",
+        "flows": {
+          "clientCredentials": {
+            "scopes": {},
+            "tokenUrl": "https://tdx.transportdata.tw/auth/realms/TDXConnect/protocol/openid-connect/token"
+          }
+        },
+        "type": "oauth2"
+      }
+    }
+  },
+  "info": {
+    "contact": {
+      "email": "tdx@motc.gov.tw",
+      "name": "TDX客服信箱"
+    },
+    "description": "本平臺提供涵蓋全國尺度之交通旅運資料服務API，歡迎各產政學單位介接使用。\n<br><span class=swagger-description-indicatation>利用本平臺開放資料進行各項應用服務開發時，請考量不同特性使用者(如：性別/身心障礙/老幼等)的需求，並歡迎回饋寶貴意見。</span>\n<br>計費方式：\n<br>計次：1,500次/1點\n<br>計量：150MB/1點\n---\n##### API使用說明與注意事項：\n1. 如您尚未註冊平臺會員帳號，或未以帳號登入，您將僅能以「訪客模式」使用平臺服務，包含：限以瀏覽器存取，限使用`【基礎服務】`，且限制每個呼叫來源端IP每日存取至多20次。。\n2. 如您已註冊平臺會員帳號，請務必確保在存取服務(包含瀏覽器、程式呼叫API)時帶入您的API金鑰，方能以「會員模式」使用完整平臺服務，包含平臺各類資料服務，如`【基礎服務】`、`【進階服務】`、`【加值服務】`、`【歷史服務】`、`【圖資服務】`、`【第三方服務】`等。\n3. 建議您立即[註冊平臺會員帳號](/register)，依您用量需求訂閱服務方案，並於[【會員中心->資料服務->API金鑰】](/user/dataservice/key)取得API金鑰(即Client Id和Client Secret資訊)。\n4. 會員訂閱服務方案之級別不同，將決定其API金鑰之存取頻率有不同限制，各個方案的存取頻率限制說明請參考[訂閱收費](/pricing)。\n5. 以瀏覽器帶入API金鑰之操作方式：請點選Swagger UI上的Authorize按鈕，依指示填入Client Id和Client Secret資訊並進行驗證，驗證完成後可開始於Swagger UI使用API。\n6. 以程式呼叫API帶入API金鑰之操作方式：請參考[範例程式](https://github.com/tdxmotc/SampleCode)。\n7. 不論您是以瀏覽器或是以程式呼叫API，所有服務存取行為均將被記錄並定期檢視，以確保系統資源使用的合理分配與避免遭受濫用。\n\nAPI OAS文本 :[請點我](https://tdx.transportdata.tw/webapi/File/Swagger/V3/eb87998f-2f9c-4592-8d75-c62e5b724962)",
+    "termsOfService": "https://tdx.transportdata.tw/term",
+    "title": "公共運輸-航空",
+    "version": "v2"
+  },
+  "openapi": "3.0.4",
+  "paths": {
+    "/v2/Air/Airline": {
+      "get": {
+        "description": "提供航空公司IATA與ICAO國際代碼、航空公司名稱、電子信箱、地址、聯繫電話、國籍等欄位資訊",
+        "operationId": "AirApi_Airline_2011_1",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airline"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得航空公司資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/Airline/{IATA}": {
+      "get": {
+        "description": "提供航空公司IATA與ICAO國際代碼、航空公司名稱、電子信箱、地址、聯繫電話、國籍等欄位資訊",
+        "operationId": "AirApi_Airline_2011",
+        "parameters": [
+          {
+            "description": "航空公司代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airline"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          }
+        },
+        "summary": "取得指定[航空公司]資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/Airport": {
+      "get": {
+        "description": "提供機場名稱、機場IATA與ICAO國際代碼、機場經緯度座標、國籍、地址等欄位資訊",
+        "operationId": "AirApi_Airport_2010",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airport"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得機場資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/Airport/{IATA}": {
+      "get": {
+        "description": "提供機場名稱、機場IATA與ICAO國際代碼、機場經緯度座標、國籍、地址等欄位資訊",
+        "operationId": "AirApi_Airport_2010_1",
+        "parameters": [
+          {
+            "description": "機場代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airport"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          }
+        },
+        "summary": "取得指定[機場]資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/DailyFlightSchedule/Domestic/{IATA}": {
+      "get": {
+        "description": "國內線航空公司提供之每日飛行班表，包含航空公司IATA國際代碼、航線代碼、航班日期、班機號碼、起訖機場、起飛時間、機型、班次註記等欄位資訊",
+        "operationId": "AirApi_Domestic_DailySchedule_2020",
+        "parameters": [
+          {
+            "description": "航空公司代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "enum": [
+                "AE",
+                "B7",
+                "DA"
+              ],
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.DailyFlightSchedule"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得國內指定 [航空公司] 每日飛行班表資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Airport": {
+      "get": {
+        "description": "提供以機場角度的航班日期、航機班號、航線種類、航空公司、起訖機場，並提供表訂、預估、實際出發與抵達時間、航班屬性與運行狀態、航廈、登機門、貨機註記等欄位資訊",
+        "operationId": "AirApi_FIDS_2015",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airport_FIDS"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得機場的即時航班資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Airport/Arrival": {
+      "get": {
+        "description": "提供以入境機場角度之航班日期、航機班號、航線種類、航空公司及起迄機場IATA國際代碼，並提供表訂、預估、實際抵達時間、航班狀態、航廈、登機門、貨機註記等即時入境資訊",
+        "operationId": "AirApi_Arrival_2013",
+        "parameters": [
+          {
+            "description": "是否為貨機",
+            "in": "query",
+            "name": "IsCargo",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSArrival"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得機場的即時入境航班",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Airport/Arrival/{IATA}": {
+      "get": {
+        "description": "提供以入境機場角度航班日期、航機班號、航線種類、航空公司及起迄機場IATA國際代碼，並提供表訂、預估、實際抵達時間、航班狀態、航廈、登機門、貨機註記等即時入境資訊",
+        "operationId": "AirApi_Arrival_2013_1",
+        "parameters": [
+          {
+            "description": "機場代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "是否為貨機",
+            "in": "query",
+            "name": "IsCargo",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSArrival"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得指定[機場的即時入境航班]",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Airport/Departure": {
+      "get": {
+        "description": "提供以出境機場角度之航班日期、航機班號、航線種類、航空公司及起迄機場IATA國際代碼，並提供表訂、預估、實際出發時間、航班狀態、航廈、登機門等即時出境資訊",
+        "operationId": "AirApi_Departure_2012",
+        "parameters": [
+          {
+            "description": "是否為貨機",
+            "in": "query",
+            "name": "IsCargo",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSDeparture"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得機場的即時出境航班",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Airport/Departure/{IATA}": {
+      "get": {
+        "description": "提供以出境機場角度之航班日期、航機班號、航線種類、航空公司及起迄機場IATA國際代碼，並提供表訂、預估、實際出發時間、航班狀態、航廈、登機門等即時出境資訊",
+        "operationId": "AirApi_Departure_2012_1",
+        "parameters": [
+          {
+            "description": "機場代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "是否為貨機",
+            "in": "query",
+            "name": "IsCargo",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDSDeparture"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得指定[機場的即時出境航班]",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Airport/{IATA}": {
+      "get": {
+        "description": "提供以機場角度的航班日期、航機班號、航線種類、航空公司、起訖機場，並提供表訂、預估、實際出發與抵達時間、航班屬性與運行狀態、航廈、登機門、貨機註記等欄位資訊",
+        "operationId": "AirApi_FIDS_2015_1",
+        "parameters": [
+          {
+            "description": "機場代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "pattern": "^((?!Arrival|Departure).)*$",
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.Airport_FIDS"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得指定[機場的即時航班]資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Flight": {
+      "get": {
+        "description": "提供以航班角度的航班日期、航機班號、航線種類、航空公司、起訖機場，並提供表訂、預估、實際出發與抵達時間、航班屬性與運行狀態、航廈、登機門、貨機註記等欄位資訊",
+        "operationId": "AirApi_Flight_2014",
+        "parameters": [
+          {
+            "description": "是否為貨機",
+            "in": "query",
+            "name": "IsCargo",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDS"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得即時航班資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/FIDS/Flight/{FlightNo}": {
+      "get": {
+        "description": "提供以航班角度的航班日期、航機班號、航線種類、航空公司、起訖機場，並提供表訂、預估、實際出發與抵達時間、航班屬性與運行狀態、航廈、登機門、貨機註記等欄位資訊",
+        "operationId": "AirApi_Flight_2014_1",
+        "parameters": [
+          {
+            "description": "航機班號",
+            "in": "path",
+            "name": "FlightNo",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "是否為貨機",
+            "in": "query",
+            "name": "IsCargo",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.FIDS"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得指定[即時航班]資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/GeneralSchedule/Domestic": {
+      "get": {
+        "description": "提供國內線之航空定期時刻表，包含航空公司代碼、班號、班表起訖日期、起迄機場、出發與抵達時間、各週執飛情形、航廈及版本編號等國內定期航班資訊",
+        "operationId": "AirApi_Domestic_2017",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.GeneralFlightSchedule"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得國內航空定期時刻表",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/GeneralSchedule/International": {
+      "get": {
+        "description": "提供國際線之航空定期時刻表，包含航空公司代碼、班號、班表起訖日期、起迄機場、出發與抵達時間、各週執飛情形、航廈及版本編號等國內定期航班資訊",
+        "operationId": "AirApi_International_2018",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.GeneralFlightSchedule"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得國際航空定期時刻表",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/METAR/Airport": {
+      "get": {
+        "description": "提供機場代碼、機場氣象觀測站代碼、國家、城市、機場氣象觀測站座標、觀測時間、機場天氣報告(METAR/SPECI)、風向、風速、盛行能見度、雲冪、溫度等欄位資訊。 <br/> 目前提供之機場氣象觀測站IATA代碼清單: <br/> TSA:松山機場 KHH:高雄機場 <br/> TPE:桃園機場 MFK:北竿機場 <br/> LZN:南竿機場 KNH:金門機場 <br/> MZG:澎湖機場 RMQ:臺中機場 <br/> CYI:嘉義機場 TNN:臺南機場 <br/> HUN:花蓮機場 TTT:臺東機場 <br/> KYD:蘭嶼機場 GNI:綠島機場",
+        "operationId": "AirApi_METAR_2016",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.METAR"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得[國內機場]氣象資訊觀測資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/METAR/Airport/{IATA}": {
+      "get": {
+        "description": "取得指定[國內機場]氣象資訊觀測資料",
+        "operationId": "AirApi_METAR_2016_1",
+        "parameters": [
+          {
+            "description": "機場代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.METAR"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得指定[國內機場]氣象資訊觀測資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/News": {
+      "get": {
+        "description": "提供最新消息代碼、語系、發布單位、機場 IATA 國際代碼、標題、類別、內容描述、聯絡資訊、網址連結及公告起訖時間與發布時間等欄位資訊",
+        "operationId": "AirApi_News_2023",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Model.Air.POCO.V2.News"
+                  },
+                  "title": "Array",
+                  "type": "array",
+                  "xml": {
+                    "name": "ArrayOfNews",
+                    "namespace": "https://ptx.transportdata.tw/standard/schema/",
+                    "wrapped": true
+                  }
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得最新消息資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/RouteFare/Domestic/{IATA}": {
+      "get": {
+        "description": "國內線航空公司提供之航線票價資料，包含航空公司IATA國際代碼、起迄點機場資訊、票價名稱、票種類型、費率等級、艙等、計費價格等欄位資訊",
+        "operationId": "AirApi_Domestic_RouteFare_2021",
+        "parameters": [
+          {
+            "description": "航空公司代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "enum": [
+                "AE",
+                "B7",
+                "DA"
+              ],
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.RouteFare"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得國內指定 [航空公司] 航線票價資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    },
+    "/v2/Air/SeatAvailability/Domestic/{IATA}/AirRoute/{AirRoute}/FlightDate/{FlightDate}/FlightNumber/{FlightNumber}": {
+      "get": {
+        "description": "國內線航空公司提供之航班即時剩餘位資料，包含航空公司IATA國際代碼、航線代碼、航班日期、班機號碼、起迄點機場資訊、機艙售票狀態等欄位資訊。 <br/> 注意事項: <br/> 1.可透過每日飛行班表之航線/日期/航班編號參數，於航班即時剩餘位資料中查詢 <br/> 2. 航班即時剩餘位資料為確保資料即時性，採使用者呼叫再向航空公司呼叫的的機制，因此響應時間較慢 <br/> 3. 各航空公司將視呼叫情形調整rate limit，立榮航空即時航班剩餘位rate limit: 每個IP，每半小時100次，若超過100次則擋半小時，一天最多5,000次",
+        "operationId": "AirApi_Domestic_SeatAvailability_2022",
+        "parameters": [
+          {
+            "description": "航空公司代碼",
+            "in": "path",
+            "name": "IATA",
+            "required": true,
+            "schema": {
+              "enum": [
+                "AE",
+                "B7",
+                "DA"
+              ],
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "航線代碼",
+            "in": "path",
+            "name": "AirRoute",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "航班日期，格式為 yyyy-MM-dd",
+            "in": "path",
+            "name": "FlightDate",
+            "required": true,
+            "schema": {
+              "title": "DateOnly",
+              "type": "string"
+            }
+          },
+          {
+            "description": "班機號碼",
+            "in": "path",
+            "name": "FlightNumber",
+            "required": true,
+            "schema": {
+              "title": "String",
+              "type": "string",
+              "xml": {}
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 30,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態",
+            "in": "query",
+            "name": "health",
+            "schema": {
+              "enum": [
+                "true",
+                "false"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "指定來源格式",
+            "in": "query",
+            "name": "$format",
+            "required": true,
+            "schema": {
+              "enum": [
+                "JSON",
+                "XML"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/PTX.Service.DTO.Air.Specification.V2.SeatAvailability"
+                  },
+                  "title": "Array",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "299": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PTX.Service.DTO.Shared.Specification.V3.Base.DisplayHealth"
+                }
+              }
+            },
+            "description": "加入參數'?health=true'即可查詢此API服務的健康狀態"
+          },
+          "304": {
+            "description": "服務端會在 Response 加上 Last-Modified header，表示最近的更新時間。客戶端能利用此時間，於 Request 加上 If-Modified-Since header，若沒有更新，服務端會回應 304 StatusCode 且空值 Content"
+          }
+        },
+        "summary": "取得國內指定 [航空公司] 指定 [航線代碼][航班日期][班機號碼] 即時剩餘位資料",
+        "tags": [
+          "Air"
+        ]
+      }
+    }
+  },
+  "security": [
+    {
+      "TDX": []
+    }
+  ],
+  "servers": [
+    {
+      "url": "https://tdx.transportdata.tw/api/basic"
+    }
+  ],
+  "tags": [
+    {
+      "description": "航空",
+      "name": "Air"
+    }
+  ]
+}

@@ -1,0 +1,4668 @@
+{
+  "components": {
+    "schemas": {
+      "Attraction": {
+        "additionalProperties": false,
+        "description": "景點基本資料",
+        "properties": {
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "AssetsClass": {
+            "description": "文化資產級別",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "AttractionClasses": {
+            "description": "景點類型",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "AttractionID": {
+            "description": "景點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "AttractionName": {
+            "description": "景點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Description": {
+            "description": "景點文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "FeeInfo": {
+            "description": "收費資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Geometry": {
+            "description": "面形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "IsAccessibleForFree": {
+            "description": "免費入場",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "IsPublicAccess": {
+            "description": "是否為向公眾開放場域",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PositionLat": {
+            "description": "景點坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "景點坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ServiceStatus": {
+            "description": "營運狀態",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ServiceTimeInfo": {
+            "description": "營運時間文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Tags": {
+            "description": "標籤",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "VisitDuration": {
+            "description": "建議停留時間(分鐘)",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Attraction0": {
+        "$ref": "#/components/schemas/Attraction"
+      },
+      "AttractionFee": {
+        "additionalProperties": false,
+        "description": "景點收費資料",
+        "properties": {
+          "AttractionID": {
+            "description": "景點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "AttractionName": {
+            "description": "景點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Fees": {
+            "description": "收費資訊",
+            "items": {
+              "$ref": "#/components/schemas/FeeType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "AttractionFee2": {
+        "$ref": "#/components/schemas/AttractionFee"
+      },
+      "AttractionRelation": {
+        "additionalProperties": false,
+        "description": "景點關聯資料",
+        "properties": {
+          "AttractionID": {
+            "description": "景點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "AttractionName": {
+            "description": "景點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "景點坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "景點坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "RelatedAirportCarParks": {
+            "description": "關聯機場停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedAirports": {
+            "description": "關聯機場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedAirport"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedAttractions": {
+            "description": "關聯景點資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedAttraction"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedBikeStations": {
+            "description": "關聯公共自行車租借站位資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedBikeStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedBusStations": {
+            "description": "關聯市區公車站位資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedBusStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedBusStops": {
+            "description": "關聯市區公車站牌資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedBusStop"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedCityCarParks": {
+            "description": "關聯縣市停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedCyclingRoutes": {
+            "description": "關聯自行車道資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCyclingRoute"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedEvents": {
+            "description": "關聯活動資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedEvent"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedFreewayCarParks": {
+            "description": "關聯高速公路服務區停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedHotels": {
+            "description": "關聯旅館民宿資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedHotel"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedInterCityBusStations": {
+            "description": "關聯公路客運站位資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedInterCityBusStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedInterCityBusStops": {
+            "description": "關聯公路客運站牌資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedInterCityBusStop"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedMetroStations": {
+            "description": "關聯捷運車站資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedMetroStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedPortCarParks": {
+            "description": "關聯港口停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedPorts": {
+            "description": "關聯港口資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedPort"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedRailStationCarParks": {
+            "description": "關聯軌道車站停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedRestaurants": {
+            "description": "關聯餐飲店家資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedRestaurant"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedThsrRailStations": {
+            "description": "關聯高鐵車站資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedRailStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTourismCarParks": {
+            "description": "關聯觀光景點停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTourismServiceSites": {
+            "description": "關聯旅遊服務站點資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedTourismServiceSite"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTraRailStations": {
+            "description": "關聯臺鐵車站資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedRailStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTrails": {
+            "description": "關聯步道資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedTrail"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "AttractionServiceTime": {
+        "additionalProperties": false,
+        "description": "景點營運時間資料",
+        "properties": {
+          "AttractionID": {
+            "description": "景點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "AttractionName": {
+            "description": "景點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "ServiceTimes": {
+            "description": "營運時間資訊",
+            "items": {
+              "$ref": "#/components/schemas/TimePeriodType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "AttractionServiceTime1": {
+        "$ref": "#/components/schemas/AttractionServiceTime"
+      },
+      "CheckTimeType": {
+        "additionalProperties": false,
+        "description": "入住及退房時間說明資料",
+        "properties": {
+          "CheckInTime": {
+            "description": "入住時間",
+            "nullable": true,
+            "type": "string"
+          },
+          "CheckOutTime": {
+            "description": "退房時間",
+            "nullable": true,
+            "type": "string"
+          },
+          "Description": {
+            "description": "文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "EffectiveDate": {
+            "description": "有效期限起始",
+            "nullable": true,
+            "type": "string"
+          },
+          "ExpireDate": {
+            "description": "有效期限結束",
+            "nullable": true,
+            "type": "string"
+          },
+          "Name": {
+            "description": "名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "ServiceDays": {
+            "description": "營運服務日",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "CyclingRoute": {
+        "additionalProperties": false,
+        "description": "自行車道基本資料",
+        "properties": {
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "BranchNo": {
+            "description": "自行車道分岔路段編號",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ConstructionStatus": {
+            "description": "建設狀況",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "CyclingAltitude": {
+            "description": "自行車道航點高度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "CyclingLength": {
+            "description": "自行車道長度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "CyclingRouteClass": {
+            "description": "自行車道類型",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "CyclingRouteID": {
+            "description": "自行車道唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "CyclingRouteName": {
+            "description": "自行車道名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "CyclingType": {
+            "description": "自行車道道路型式",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "CyclingWidth": {
+            "description": "自行車道寬度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "Description": {
+            "description": "自行車道文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Direction": {
+            "description": "自行車道車行方向",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "FeeInfo": {
+            "description": "收費資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Geometry": {
+            "description": "自行車道線形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "HasLamp": {
+            "description": "自行車道路照明設備",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "IsAccessibleForFree": {
+            "description": "免費入場",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "IsCircle": {
+            "description": "是否為環型自行車道",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "IsPublicAccess": {
+            "description": "是否為向公眾開放場域",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "NetworkType": {
+            "description": "是否為地方路網",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Pavements": {
+            "description": "自行車道鋪面",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RoadWidth": {
+            "description": "所屬道路寬度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ServiceStatus": {
+            "description": "營運狀態",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ServiceTimeInfo": {
+            "description": "營運時間文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Slope": {
+            "description": "自行車道路段坡度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Structure": {
+            "description": "道路結構",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "VisitDuration": {
+            "description": "自行車道騎行時間(分鐘)",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "CyclingRoute9": {
+        "$ref": "#/components/schemas/CyclingRoute"
+      },
+      "CyclingRouteFacility": {
+        "additionalProperties": false,
+        "description": "自行車道周邊設施資料",
+        "properties": {
+          "CyclingRouteID": {
+            "description": "自行車道唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "CyclingRouteName": {
+            "description": "自行車道名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "周邊設施資料",
+            "items": {
+              "$ref": "#/components/schemas/CyclingRouteFacilityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "CyclingRouteFacility10": {
+        "$ref": "#/components/schemas/CyclingRouteFacility"
+      },
+      "CyclingRouteFacilityType": {
+        "additionalProperties": false,
+        "description": "周邊設施資料",
+        "properties": {
+          "CyclingRouteFacilityID": {
+            "description": "自行車道周邊設施唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "CyclingRouteFacilityName": {
+            "description": "自行車道周邊設施名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Description": {
+            "description": "自行車道周邊設施文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          }
+        },
+        "type": "object"
+      },
+      "Event": {
+        "additionalProperties": false,
+        "description": "活動基本資料",
+        "properties": {
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "CalendarURLs": {
+            "description": "行事曆網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Description": {
+            "description": "活動文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "EndDateTime": {
+            "description": "結束日期時間",
+            "type": "string"
+          },
+          "EventClasses": {
+            "description": "活動類型",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "EventID": {
+            "description": "活動唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "EventName": {
+            "description": "活動名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "EventStatus": {
+            "description": "活動狀態",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "FeeInfo": {
+            "description": "收費資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Geometry": {
+            "description": "面形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "IsAccessibleForFree": {
+            "description": "免費入場",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Participant": {
+            "description": "參與對象",
+            "nullable": true,
+            "type": "string"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PositionLat": {
+            "description": "活動坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "活動坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "PreviousStartDates": {
+            "description": "先前排定之活動起始日期",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "StartDateTime": {
+            "description": "起始日期時間",
+            "type": "string"
+          },
+          "Tags": {
+            "description": "標籤",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Event11": {
+        "$ref": "#/components/schemas/Event"
+      },
+      "FeeType": {
+        "additionalProperties": false,
+        "description": "收費說明資料",
+        "properties": {
+          "Description": {
+            "description": "文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Name": {
+            "description": "名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Price": {
+            "description": "價格",
+            "format": "int32",
+            "type": "integer"
+          },
+          "URL": {
+            "description": "網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Hotel": {
+        "additionalProperties": false,
+        "description": "旅館民宿基本資料",
+        "properties": {
+          "AccessibleRooms": {
+            "description": "無障礙客房數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "CeilingPrice": {
+            "description": "參考最高房價",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "CheckTimes": {
+            "description": "入住及退房時間說明",
+            "items": {
+              "$ref": "#/components/schemas/CheckTimeType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Description": {
+            "description": "旅館民宿文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Geometry": {
+            "description": "面形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "HotelCertificationMarks": {
+            "description": "旅館民宿標章/認證資料",
+            "items": {
+              "$ref": "#/components/schemas/HotelCertificationMarkType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "HotelClasses": {
+            "description": "旅館民宿類型",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "HotelID": {
+            "description": "旅館民宿唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "HotelLicenseNumber": {
+            "description": "旅館民宿證號",
+            "nullable": true,
+            "type": "string"
+          },
+          "HotelName": {
+            "description": "旅館民宿名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "HotelStars": {
+            "description": "星級旅館",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "LiftingEquipments": {
+            "description": "昇降設備數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "LowestPrice": {
+            "description": "參考最低房價",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "ParkingSpaces": {
+            "description": "停車車位數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PositionLat": {
+            "description": "旅館民宿坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "旅館民宿坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RoomInfo": {
+            "description": "房型、價目及數量",
+            "nullable": true,
+            "type": "string"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ServiceInfo": {
+            "description": "旅館民宿服務內容",
+            "nullable": true,
+            "type": "string"
+          },
+          "ServiceStatus": {
+            "description": "營運狀態",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ServiceTimeInfo": {
+            "description": "營運時間文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TaiwanHost": {
+            "description": "好客民宿",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Toilets": {
+            "description": "公共廁所數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "TotalCapacity": {
+            "description": "總容納人數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "TotalRooms": {
+            "description": "房間數",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Hotel5": {
+        "$ref": "#/components/schemas/Hotel"
+      },
+      "HotelCertificationMarkType": {
+        "additionalProperties": false,
+        "description": "旅館民宿標章/認證資料",
+        "properties": {
+          "HotelCertificationMarkClass": {
+            "description": "旅館民宿標章/認證類型代碼",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "HotelCertificationMarkLevel": {
+            "description": "旅館民宿標章/認證等級",
+            "nullable": true,
+            "type": "string"
+          },
+          "HotelCertificationMarkNumber": {
+            "description": "旅館民宿標章/認證證號或編號",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "ImageType": {
+        "additionalProperties": false,
+        "description": "影像資料",
+        "properties": {
+          "Description": {
+            "description": "文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Height": {
+            "description": "高度",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Keywords": {
+            "description": "關鍵字",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Name": {
+            "description": "名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "URL": {
+            "description": "網址",
+            "nullable": true,
+            "type": "string"
+          },
+          "Width": {
+            "description": "寬度",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "LocatedCityType": {
+        "additionalProperties": false,
+        "description": "關聯區域所在縣市資料",
+        "properties": {
+          "City": {
+            "description": "縣市名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "CityCode": {
+            "description": "縣市代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "Class": {
+            "description": "類型",
+            "format": "int32",
+            "type": "integer"
+          },
+          "Name": {
+            "description": "名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Town": {
+            "description": "行政區(鄉鎮區)名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "TownCode": {
+            "description": "行政區(鄉鎮區)代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "OrganizationType": {
+        "additionalProperties": false,
+        "description": "組織/單位資料",
+        "properties": {
+          "AgencyCode": {
+            "description": "機關代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "Class": {
+            "description": "組織/單位類型",
+            "nullable": true,
+            "type": "string"
+          },
+          "Email": {
+            "description": "電子信箱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Faxes": {
+            "description": "傳真電話",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MobilePhones": {
+            "description": "行動電話",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Name": {
+            "description": "組織/單位名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "TaxCode": {
+            "description": "營利事業暨扣繳單位統一編號",
+            "nullable": true,
+            "type": "string"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "URL": {
+            "description": "網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "PostalAddressType": {
+        "additionalProperties": false,
+        "description": "郵政地址資料",
+        "properties": {
+          "City": {
+            "description": "縣市名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "CityCode": {
+            "description": "縣市代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StreetAddress": {
+            "description": "街道名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Town": {
+            "description": "行政區(鄉鎮區)名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "TownCode": {
+            "description": "行政區(鄉鎮區)代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "ZipCode": {
+            "description": "郵遞區號",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedAirport": {
+        "additionalProperties": false,
+        "description": "關聯機場資料",
+        "properties": {
+          "AirportID": {
+            "description": "機場代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "AirportName": {
+            "description": "機場名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedAttraction": {
+        "additionalProperties": false,
+        "description": "關聯景點資料",
+        "properties": {
+          "AttractionID": {
+            "description": "景點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "AttractionName": {
+            "description": "景點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "景點坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "景點坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedBikeStation": {
+        "additionalProperties": false,
+        "description": "關聯公共自行車租借站點資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StationID": {
+            "description": "站點代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationName": {
+            "description": "站點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationUID": {
+            "description": "站點唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedBusStation": {
+        "additionalProperties": false,
+        "description": "關聯市區公車站位資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StationID": {
+            "description": "站位代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationName": {
+            "description": "站位名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationUID": {
+            "description": "站位唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedBusStop": {
+        "additionalProperties": false,
+        "description": "關聯市區公車站牌資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StopID": {
+            "description": "站牌代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StopName": {
+            "description": "站牌名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StopUID": {
+            "description": "站牌唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedCarPark": {
+        "additionalProperties": false,
+        "description": "關聯停車場資料",
+        "properties": {
+          "CarParkID": {
+            "description": "停車場代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "CarParkName": {
+            "description": "停車場名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedCyclingRoute": {
+        "additionalProperties": false,
+        "description": "關聯自行車道資料",
+        "properties": {
+          "CyclingRouteID": {
+            "description": "自行車道唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "CyclingRouteName": {
+            "description": "自行車道名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "自行車道坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "自行車道坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedEvent": {
+        "additionalProperties": false,
+        "description": "關聯活動資料",
+        "properties": {
+          "EventID": {
+            "description": "活動唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "EventName": {
+            "description": "活動名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "活動坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "活動坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedHotel": {
+        "additionalProperties": false,
+        "description": "關聯旅館民宿資料",
+        "properties": {
+          "HotelID": {
+            "description": "旅館民宿唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "HotelName": {
+            "description": "旅館民宿名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "旅館民宿坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "旅館民宿坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedInterCityBusStation": {
+        "additionalProperties": false,
+        "description": "關聯公路客運站位資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StationID": {
+            "description": "站位代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationName": {
+            "description": "站位名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationUID": {
+            "description": "站位唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedInterCityBusStop": {
+        "additionalProperties": false,
+        "description": "關聯公路客運站牌資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StopID": {
+            "description": "站牌代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StopName": {
+            "description": "站牌名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StopUID": {
+            "description": "站牌唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedMetroStation": {
+        "additionalProperties": false,
+        "description": "關聯捷運車站資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StationID": {
+            "description": "車站代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationName": {
+            "description": "車站名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationUID": {
+            "description": "車站唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedPort": {
+        "additionalProperties": false,
+        "description": "關聯港口資料",
+        "properties": {
+          "PortID": {
+            "description": "港口代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "PortName": {
+            "description": "港口名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedRailStation": {
+        "additionalProperties": false,
+        "description": "關聯軌道車站資料",
+        "properties": {
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "StationID": {
+            "description": "車站代碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationName": {
+            "description": "車站名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "StationUID": {
+            "description": "車站唯一識別代碼",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedRestaurant": {
+        "additionalProperties": false,
+        "description": "關聯餐飲店家資料",
+        "properties": {
+          "PositionLat": {
+            "description": "餐飲店家坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "餐飲店家坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "RestaurantID": {
+            "description": "餐飲店家唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "RestaurantName": {
+            "description": "餐飲店家名稱",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedTourismServiceSite": {
+        "additionalProperties": false,
+        "description": "關聯旅遊服務站點資料",
+        "properties": {
+          "PositionLat": {
+            "description": "旅遊服務站點坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "旅遊服務站點坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "TourismServiceSiteID": {
+            "description": "旅遊服務站點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "TourismServiceSiteName": {
+            "description": "旅遊服務站點名稱",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelatedTrail": {
+        "additionalProperties": false,
+        "description": "關聯步道資料",
+        "properties": {
+          "PositionLat": {
+            "description": "步道坐標緯度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "步道坐標經度",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "TrailID": {
+            "description": "步道唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "TrailName": {
+            "description": "步道名稱",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RelationData": {
+        "additionalProperties": false,
+        "description": "關聯資料",
+        "properties": {
+          "RelatedAirportCarParks": {
+            "description": "關聯機場停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedAirports": {
+            "description": "關聯機場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedAirport"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedAttractions": {
+            "description": "關聯景點資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedAttraction"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedBikeStations": {
+            "description": "關聯公共自行車租借站位資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedBikeStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedBusStations": {
+            "description": "關聯市區公車站位資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedBusStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedBusStops": {
+            "description": "關聯市區公車站牌資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedBusStop"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedCityCarParks": {
+            "description": "關聯縣市停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedCyclingRoutes": {
+            "description": "關聯自行車道資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCyclingRoute"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedEvents": {
+            "description": "關聯活動資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedEvent"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedFreewayCarParks": {
+            "description": "關聯高速公路服務區停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedHotels": {
+            "description": "關聯旅館民宿資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedHotel"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedInterCityBusStations": {
+            "description": "關聯公路客運站位資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedInterCityBusStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedInterCityBusStops": {
+            "description": "關聯公路客運站牌資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedInterCityBusStop"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedMetroStations": {
+            "description": "關聯捷運車站資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedMetroStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedPortCarParks": {
+            "description": "關聯港口停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedPorts": {
+            "description": "關聯港口資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedPort"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedRailStationCarParks": {
+            "description": "關聯軌道車站停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedRestaurants": {
+            "description": "關聯餐飲店家資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedRestaurant"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedThsrRailStations": {
+            "description": "關聯高鐵車站資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedRailStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTourismCarParks": {
+            "description": "關聯觀光景點停車場資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedCarPark"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTourismServiceSites": {
+            "description": "關聯旅遊服務站點資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedTourismServiceSite"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTraRailStations": {
+            "description": "關聯臺鐵車站資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedRailStation"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelatedTrails": {
+            "description": "關聯步道資訊",
+            "items": {
+              "$ref": "#/components/schemas/RelatedTrail"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RelationClass": {
+            "description": "關聯類型",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Restaurant": {
+        "additionalProperties": false,
+        "description": "餐飲店家基本資料",
+        "properties": {
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "CuisineClasses": {
+            "description": "餐飲店家類型",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Description": {
+            "description": "餐飲店家文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Geometry": {
+            "description": "面形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PositionLat": {
+            "description": "餐飲店家坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "餐飲店家坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RestaurantFeatures": {
+            "description": "餐飲店家特色資料",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "RestaurantID": {
+            "description": "餐飲店家唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "RestaurantName": {
+            "description": "餐飲店家名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ServiceStatus": {
+            "description": "營運狀態",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ServiceTimeInfo": {
+            "description": "營運時間文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Restaurant3": {
+        "$ref": "#/components/schemas/Restaurant"
+      },
+      "RestaurantServiceTime": {
+        "additionalProperties": false,
+        "description": "餐飲店家營運時間資料",
+        "properties": {
+          "RestaurantID": {
+            "description": "餐飲店家唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "RestaurantName": {
+            "description": "餐飲店家名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "ServiceTimes": {
+            "description": "營運時間資訊",
+            "items": {
+              "$ref": "#/components/schemas/TimePeriodType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "RestaurantServiceTime4": {
+        "$ref": "#/components/schemas/RestaurantServiceTime"
+      },
+      "SocialMediaUrlType": {
+        "additionalProperties": false,
+        "description": "社群媒體資料",
+        "properties": {
+          "Class": {
+            "description": "類型",
+            "nullable": true,
+            "type": "string"
+          },
+          "Description": {
+            "description": "文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Keywords": {
+            "description": "關鍵字",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Name": {
+            "description": "名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "Tags": {
+            "description": "標籤",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "URL": {
+            "description": "網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "TelephoneType": {
+        "additionalProperties": false,
+        "description": "聯絡電話資料",
+        "properties": {
+          "Ext": {
+            "description": "分機",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Tel": {
+            "description": "市話",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "TimePeriodType": {
+        "additionalProperties": false,
+        "description": "時段說明資料",
+        "properties": {
+          "Description": {
+            "description": "文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "EffectiveDate": {
+            "description": "有效期限起始",
+            "nullable": true,
+            "type": "string"
+          },
+          "EndTime": {
+            "description": "結束時間",
+            "nullable": true,
+            "type": "string"
+          },
+          "ExpireDate": {
+            "description": "有效期限結束",
+            "nullable": true,
+            "type": "string"
+          },
+          "Name": {
+            "description": "名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "ServiceDays": {
+            "description": "營運服務日",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "StartTime": {
+            "description": "起始時間",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "TourismServiceSite": {
+        "additionalProperties": false,
+        "description": "旅遊服務站點基本資料",
+        "properties": {
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Description": {
+            "description": "旅遊服務站點文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Geometry": {
+            "description": "面形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PositionLat": {
+            "description": "旅遊服務站點坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "旅遊服務站點坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ServiceStatus": {
+            "description": "營運狀態",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ServiceTimeInfo": {
+            "description": "營運時間文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TourismServiceSiteClasses": {
+            "description": "旅遊服務站點類型",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TourismServiceSiteFeatures": {
+            "description": "旅遊服務站點之服務特色",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TourismServiceSiteID": {
+            "description": "旅遊服務站點唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "TourismServiceSiteName": {
+            "description": "旅遊服務站點名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "TourismServiceSite6": {
+        "$ref": "#/components/schemas/TourismServiceSite"
+      },
+      "Trail": {
+        "additionalProperties": false,
+        "description": "步道基本資料",
+        "properties": {
+          "AlternateNames": {
+            "description": "別名",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "BestVisitMonths": {
+            "description": "最佳造訪月份",
+            "nullable": true,
+            "type": "string"
+          },
+          "BranchNo": {
+            "description": "步道分岔路段編號",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Description": {
+            "description": "步道文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Facilities": {
+            "description": "提供設施資訊",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "FeeInfo": {
+            "description": "收費資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Geometry": {
+            "description": "步道線形空間資料",
+            "nullable": true,
+            "type": "string"
+          },
+          "HasPermitStop": {
+            "description": "是否有入山/入園管制",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "Images": {
+            "description": "影像/照片",
+            "items": {
+              "$ref": "#/components/schemas/ImageType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "IsAccessibleForFree": {
+            "description": "免費入場",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "IsCircle": {
+            "description": "是否為環型步道",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "IsPublicAccess": {
+            "description": "是否為向公眾開放場域",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "LocatedCities": {
+            "description": "關聯區域所在縣市鄉鎮",
+            "items": {
+              "$ref": "#/components/schemas/LocatedCityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "MapURLs": {
+            "description": "簡圖或地圖網址",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Organizations": {
+            "description": "組織/單位",
+            "items": {
+              "$ref": "#/components/schemas/OrganizationType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ParkingInfo": {
+            "description": "停車場資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "Pavements": {
+            "description": "步道路面狀況類型",
+            "items": {
+              "format": "int32",
+              "type": "integer"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PaymentMethods": {
+            "description": "付款方式",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "Remarks": {
+            "description": "備註資訊",
+            "nullable": true,
+            "type": "string"
+          },
+          "ReservationURLs": {
+            "description": "預約網站資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "SameAsURLs": {
+            "description": "同義於…網址資訊",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "ServiceStatus": {
+            "description": "營運狀態",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "ServiceTimeInfo": {
+            "description": "營運時間文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "SocialMediaURLs": {
+            "description": "社群媒體資訊",
+            "items": {
+              "$ref": "#/components/schemas/SocialMediaUrlType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "Telephones": {
+            "description": "聯絡電話",
+            "items": {
+              "$ref": "#/components/schemas/TelephoneType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TrafficInfo": {
+            "description": "交通資訊文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "TrailClass": {
+            "description": "步道類型",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "TrailHeight": {
+            "description": "海拔高度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "TrailID": {
+            "description": "步道唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "TrailLength": {
+            "description": "步道長度(公尺)",
+            "format": "double",
+            "nullable": true,
+            "type": "number"
+          },
+          "TrailName": {
+            "description": "步道名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          },
+          "VisitDuration": {
+            "description": "步道步行時間(分鐘)",
+            "format": "int32",
+            "nullable": true,
+            "type": "integer"
+          },
+          "WebsiteUrl": {
+            "description": "官網網址",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "Trail7": {
+        "$ref": "#/components/schemas/Trail"
+      },
+      "TrailFacility": {
+        "additionalProperties": false,
+        "description": "步道周邊設施資料",
+        "properties": {
+          "Facilities": {
+            "description": "周邊設施資料",
+            "items": {
+              "$ref": "#/components/schemas/TrailFacilityType"
+            },
+            "nullable": true,
+            "type": "array"
+          },
+          "TrailID": {
+            "description": "步道唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "TrailName": {
+            "description": "步道名稱",
+            "nullable": true,
+            "type": "string"
+          },
+          "UpdateTime": {
+            "description": "資料更新日期時間",
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "TrailFacility8": {
+        "$ref": "#/components/schemas/TrailFacility"
+      },
+      "TrailFacilityType": {
+        "additionalProperties": false,
+        "description": "周邊設施資料",
+        "properties": {
+          "Description": {
+            "description": "步道周邊設施文字描述",
+            "nullable": true,
+            "type": "string"
+          },
+          "PositionLat": {
+            "description": "坐標緯度",
+            "format": "double",
+            "type": "number"
+          },
+          "PositionLon": {
+            "description": "坐標經度",
+            "format": "double",
+            "type": "number"
+          },
+          "PostalAddress": {
+            "$ref": "#/components/schemas/PostalAddressType"
+          },
+          "TrailFacilityID": {
+            "description": "步道周邊設施唯一識別碼",
+            "nullable": true,
+            "type": "string"
+          },
+          "TrailFacilityName": {
+            "description": "步道周邊設施名稱",
+            "nullable": true,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "securitySchemes": {
+      "TDX": {
+        "description": "TDX會員可至【會員專區-資料服務-服務金鑰】功能頁面，從預設金鑰(或建立新的金鑰)取得Client Id和Client Secret資訊，分別輸入至下方client_id和client_secret欄位、按下Authorize按鈕，即可開始於Swagger介面呼叫TDX API。",
+        "flows": {
+          "clientCredentials": {
+            "scopes": {},
+            "tokenUrl": "https://tdx.transportdata.tw/auth/realms/TDXConnect/protocol/openid-connect/token"
+          }
+        },
+        "type": "oauth2"
+      }
+    }
+  },
+  "info": {
+    "contact": {
+      "email": "tdx@motc.gov.tw",
+      "name": "TDX客服信箱"
+    },
+    "description": "交通部觀光署蒐集各政府機關所發布空間化觀光資訊，內容包含旅遊景點、活動訊息、餐飲美食及旅館民宿、旅遊服務站點、步道、自行車道等資料，提供完整之觀光 GIS 基礎資料給業者進行加值應用，發布給所需之使用者，創造觀光發展及全新的商品與服務，提供遊客無縫隙旅遊資訊服務。觀光資料標準 V2.1 資料，請參考「[觀光資料標準 V2.1](https://media.taiwan.net.tw/Upload/觀光資料標準V2.1.pdf)」\n\n使用本服務需先註冊為會員，透過API金鑰才能呼叫，歡迎各產政學單位介接使用。\n計費方式：</br>\n計次：不計入</br>\n計量：不計入</br>\n\n如有任何使用上的問題，請您使用Email或電話聯繫觀光服務承辦與維運團隊：</br>\n\n`交通部觀光署邱湘淩:`</br>\n`Email : chl@tad.gov.tw `</br>\n`Tel : 02-23491500#8764 `</br>\n\n`維運廠商(台灣地理資訊中心):`</br>\n`Email : s711331614@tgic.org.tw `</br>\n`Tel : 02-23931122#886 `</br>\n---\n##### API使用說明與注意事項：\n1. 如您尚未註冊平臺會員帳號，或未以帳號登入，您將僅能以「訪客模式」使用平臺服務，包含：限以瀏覽器存取，限使用`【基礎服務】`，且限制每個呼叫來源端IP每日存取至多20次。。\n2. 如您已註冊平臺會員帳號，請務必確保在存取服務(包含瀏覽器、程式呼叫API)時帶入您的API金鑰，方能以「會員模式」使用完整平臺服務，包含平臺各類資料服務，如`【基礎服務】`、`【進階服務】`、`【加值服務】`、`【歷史服務】`、`【圖資服務】`、`【第三方服務】`等。\n3. 建議您立即[註冊平臺會員帳號](/register)，依您用量需求訂閱服務方案，並於[【會員中心->資料服務->API金鑰】](/user/dataservice/key)取得API金鑰(即Client Id和Client Secret資訊)。\n4. 會員訂閱服務方案之級別不同，將決定其API金鑰之存取頻率有不同限制，各個方案的存取頻率限制說明請參考[訂閱收費](/pricing)。\n5. 以瀏覽器帶入API金鑰之操作方式：請點選Swagger UI上的Authorize按鈕，依指示填入Client Id和Client Secret資訊並進行驗證，驗證完成後可開始於Swagger UI使用API。\n6. 以程式呼叫API帶入API金鑰之操作方式：請參考[範例程式](https://github.com/tdxmotc/SampleCode)。\n7. 不論您是以瀏覽器或是以程式呼叫API，所有服務存取行為均將被記錄並定期檢視，以確保系統資源使用的合理分配與避免遭受濫用。\n\nAPI OAS文本 :[請點我](https://tdx.transportdata.tw/webapi/File/Swagger/V3/0aed433a-9e95-404d-974c-4e70e29ae460)",
+    "license": {
+      "name": "政府資料開放授權條款－第1版",
+      "url": "https://data.gov.tw/license"
+    },
+    "termsOfService": "https://tdx.transportdata.tw/term",
+    "title": "觀光資訊資料庫開放資料",
+    "version": "V2"
+  },
+  "openapi": "3.0.4",
+  "paths": {
+    "/service/odata/V2/Tourism/Attraction": {
+      "get": {
+        "description": "描述景點基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及景點類型、文化資產級別等內容。",
+        "operationId": "Tourism_0101",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/Attraction"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "景點基本資料"
+          }
+        },
+        "summary": "取得景點基本資料",
+        "tags": [
+          "Attraction 景點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Attraction/ServiceTime": {
+      "get": {
+        "description": "描述景點營運時間說明，包括營運時段之起迄，以及營運服務日等內容。",
+        "operationId": "Tourism_0103",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/AttractionServiceTime"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "景點營運時間資料"
+          }
+        },
+        "summary": "取得景點營運時間資料",
+        "tags": [
+          "Attraction 景點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Attraction/{AttractionID}": {
+      "get": {
+        "description": "描述景點基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及景點類型、文化資產級別等內容。",
+        "operationId": "Tourism_0102",
+        "parameters": [
+          {
+            "description": "景點編號",
+            "in": "path",
+            "name": "AttractionID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Attraction"
+                }
+              }
+            },
+            "description": "景點基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的景點基本資料",
+        "tags": [
+          "Attraction 景點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Attraction/{AttractionID}/Relations": {
+      "get": {
+        "description": "空間查詢結果涵蓋鄰近之景點、餐飲店家、旅館民宿、旅遊服務站點、步道、自行車道、活動等觀光資料，以及市區公車站位/站牌、公路客運站位/站牌、公共自行車租借站點、捷運車站、高鐵車站、臺鐵車站、機場、港口、停車場等交通場站資料。",
+        "operationId": "Tourism_0002",
+        "parameters": [
+          {
+            "description": "景點編號",
+            "in": "path",
+            "name": "AttractionID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "距離(公尺)，上限為 1000",
+            "in": "query",
+            "name": "Distance",
+            "required": true,
+            "schema": {
+              "default": 500,
+              "format": "int32",
+              "maximum": 1000,
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AttractionRelation"
+                }
+              }
+            },
+            "description": "景點關聯資料"
+          }
+        },
+        "summary": "取得指定景點鄰近之觀光與交通場站資料",
+        "tags": [
+          "Relation 關聯資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Attraction/{AttractionID}/ServiceTime": {
+      "get": {
+        "description": "描述景點營運時間說明，包括營運時段之起迄，以及營運服務日等內容。",
+        "operationId": "Tourism_0104",
+        "parameters": [
+          {
+            "description": "景點編號",
+            "in": "path",
+            "name": "AttractionID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AttractionServiceTime"
+                }
+              }
+            },
+            "description": "景點營運時間資料"
+          }
+        },
+        "summary": "取得[指定編號]的景點營運時間資料",
+        "tags": [
+          "Attraction 景點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/AttractionFee": {
+      "get": {
+        "description": "描述景點收費資料，包括收費/票券名稱、詳細介紹、價格等內容。",
+        "operationId": "Tourism_0105",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/AttractionFee"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "景點收費資料"
+          }
+        },
+        "summary": "取得景點收費資料",
+        "tags": [
+          "Attraction 景點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/AttractionFee/{AttractionID}": {
+      "get": {
+        "description": "描述景點收費資料，包括收費/票券名稱、詳細介紹、價格等內容。",
+        "operationId": "Tourism_0106",
+        "parameters": [
+          {
+            "description": "景點編號",
+            "in": "path",
+            "name": "AttractionID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AttractionFee"
+                }
+              }
+            },
+            "description": "景點收費資料"
+          }
+        },
+        "summary": "取得[指定編號]的景點收費資料",
+        "tags": [
+          "Attraction 景點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/CyclingRoute": {
+      "get": {
+        "description": "描述自行車道基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及自行車道類型、長度等內容。",
+        "operationId": "Tourism_0601",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/CyclingRoute"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "自行車道基本資料"
+          }
+        },
+        "summary": "取得自行車道基本資料",
+        "tags": [
+          "CyclingRoute 自行車道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/CyclingRoute/{CyclingRouteID}": {
+      "get": {
+        "description": "描述自行車道基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及自行車道類型、長度等內容。",
+        "operationId": "Tourism_0602",
+        "parameters": [
+          {
+            "description": "自行車道編號",
+            "in": "path",
+            "name": "CyclingRouteID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CyclingRoute"
+                }
+              }
+            },
+            "description": "自行車道基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的自行車道基本資料",
+        "tags": [
+          "CyclingRoute 自行車道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/CyclingRouteFacility": {
+      "get": {
+        "description": "描述自行車道周邊設施基本資料，包括設施唯一識別碼、名稱、空間資料、設施類型、描述等內容。",
+        "operationId": "Tourism_0603",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/CyclingRouteFacility"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "自行車道周邊設施基本資料"
+          }
+        },
+        "summary": "取得自行車道周邊設施基本資料",
+        "tags": [
+          "CyclingRoute 自行車道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/CyclingRouteFacility/{CyclingRouteID}": {
+      "get": {
+        "description": "描述自行車道周邊設施基本資料，包括設施唯一識別碼、名稱、空間資料、設施類型、描述等內容。",
+        "operationId": "Tourism_0604",
+        "parameters": [
+          {
+            "description": "自行車道編號",
+            "in": "path",
+            "name": "CyclingRouteID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CyclingRouteFacility"
+                }
+              }
+            },
+            "description": "自行車道周邊設施資料"
+          }
+        },
+        "summary": "取得[指定自行車道編號]的周邊設施資料",
+        "tags": [
+          "CyclingRoute 自行車道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Event": {
+      "get": {
+        "description": "描述活動基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及活動類型、參與對象、起始與結束日期時間等內容。",
+        "operationId": "Tourism_0701",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/Event"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "活動基本資料"
+          }
+        },
+        "summary": "取得活動基本資料",
+        "tags": [
+          "Event 活動資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Event/{EventID}": {
+      "get": {
+        "description": "描述活動基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及活動類型、參與對象、起始與結束日期時間等內容。",
+        "operationId": "Tourism_0702",
+        "parameters": [
+          {
+            "description": "活動編號",
+            "in": "path",
+            "name": "EventID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Event"
+                }
+              }
+            },
+            "description": "活動基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的活動基本資料",
+        "tags": [
+          "Event 活動資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Hotel": {
+      "get": {
+        "description": "描述旅館民宿基本資料，包括唯一識別碼、證號、名稱、空間資料、地址、聯絡電話，以及旅館民宿類型、星級旅館、入住及退房時間等內容。",
+        "operationId": "Tourism_0301",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/Hotel"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "旅館民宿基本資料"
+          }
+        },
+        "summary": "取得旅館民宿基本資料",
+        "tags": [
+          "Hotel 旅館民宿資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Hotel/{HotelID}": {
+      "get": {
+        "description": "描述旅館民宿基本資料，包括唯一識別碼、證號、名稱、空間資料、地址、聯絡電話，以及旅館民宿類型、星級旅館、入住及退房時間等內容。",
+        "operationId": "Tourism_0302",
+        "parameters": [
+          {
+            "description": "旅館民宿編號",
+            "in": "path",
+            "name": "HotelID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Hotel"
+                }
+              }
+            },
+            "description": "旅館民宿基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的旅館民宿基本資料",
+        "tags": [
+          "Hotel 旅館民宿資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Nearby": {
+      "get": {
+        "description": "空間查詢結果涵蓋鄰近之景點、餐飲店家、旅館民宿、旅遊服務站點、步道、自行車道、活動等觀光資料，以及市區公車站位/站牌、公路客運站位/站牌、公共自行車租借站點、捷運車站、高鐵車站、臺鐵車站、機場、港口、停車場等交通場站資料。",
+        "operationId": "Tourism_0001",
+        "parameters": [
+          {
+            "description": "坐標經度",
+            "in": "query",
+            "name": "X",
+            "required": true,
+            "schema": {
+              "default": 121.55642,
+              "format": "double",
+              "type": "number"
+            }
+          },
+          {
+            "description": "坐標緯度",
+            "in": "query",
+            "name": "Y",
+            "required": true,
+            "schema": {
+              "default": 25.04178,
+              "format": "double",
+              "type": "number"
+            }
+          },
+          {
+            "description": "距離(公尺)，上限為 1000",
+            "in": "query",
+            "name": "Distance",
+            "required": true,
+            "schema": {
+              "default": 500,
+              "format": "int32",
+              "maximum": 1000,
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RelationData"
+                }
+              }
+            },
+            "description": "關聯資料"
+          }
+        },
+        "summary": "取得指定座標鄰近之觀光與交通場站資料",
+        "tags": [
+          "Relation 關聯資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Restaurant": {
+      "get": {
+        "description": "描述餐飲店家基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及料理類型、特色等內容。",
+        "operationId": "Tourism_0201",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/Restaurant"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "餐飲店家基本資料"
+          }
+        },
+        "summary": "取得餐飲店家基本資料",
+        "tags": [
+          "Restaurant 餐飲店家資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Restaurant/ServiceTime": {
+      "get": {
+        "description": "描述餐飲店家營運時間說明，包括營運時段之起迄，以及營運服務日等內容。",
+        "operationId": "Tourism_0203",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/RestaurantServiceTime"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "餐飲店家營運時間資料"
+          }
+        },
+        "summary": "取得餐飲店家營運時間資料",
+        "tags": [
+          "Restaurant 餐飲店家資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Restaurant/{RestaurantID}": {
+      "get": {
+        "description": "描述餐飲餐飲店家基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及料理類型、特色等內容。",
+        "operationId": "Tourism_0202",
+        "parameters": [
+          {
+            "description": "餐飲店家編號",
+            "in": "path",
+            "name": "RestaurantID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Restaurant"
+                }
+              }
+            },
+            "description": "餐飲店家基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的餐飲店家基本資料",
+        "tags": [
+          "Restaurant 餐飲店家資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Restaurant/{RestaurantID}/ServiceTime": {
+      "get": {
+        "description": "描述餐飲店家營運時間說明，包括營運時段之起迄，以及營運服務日等內容。",
+        "operationId": "Tourism_0204",
+        "parameters": [
+          {
+            "description": "餐飲店家編號",
+            "in": "path",
+            "name": "RestaurantID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RestaurantServiceTime"
+                }
+              }
+            },
+            "description": "餐飲店家營運時間資料"
+          }
+        },
+        "summary": "取得[指定編號]的餐飲店家營運時間資料",
+        "tags": [
+          "Restaurant 餐飲店家資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/TourismServiceSite": {
+      "get": {
+        "description": "描述旅遊服務站點基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及站點類型、服務特色等內容。",
+        "operationId": "Tourism_0401",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/TourismServiceSite"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "旅遊服務站點基本資料"
+          }
+        },
+        "summary": "取得旅遊服務站點基本資料",
+        "tags": [
+          "TourismServiceSite 旅遊服務站點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/TourismServiceSite/{TourismServiceSiteID}": {
+      "get": {
+        "description": "描述旅遊服務站點基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及站點類型、服務特色等內容。",
+        "operationId": "Tourism_0402",
+        "parameters": [
+          {
+            "description": "旅遊服務站點編號",
+            "in": "path",
+            "name": "TourismServiceSiteID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TourismServiceSite"
+                }
+              }
+            },
+            "description": "旅遊服務站點基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的旅遊服務站點基本資料",
+        "tags": [
+          "TourismServiceSite 旅遊服務站點資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Trail": {
+      "get": {
+        "description": "描述步道基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及步道類型、長度、海拔高度等內容。",
+        "operationId": "Tourism_0501",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/Trail"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "步道基本資料"
+          }
+        },
+        "summary": "取得步道基本資料",
+        "tags": [
+          "Trail 步道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/Trail/{TrailID}": {
+      "get": {
+        "description": "描述步道基本資料，包括唯一識別碼、名稱、空間資料、地址、聯絡電話，以及步道類型、長度、海拔高度等內容。",
+        "operationId": "Tourism_0502",
+        "parameters": [
+          {
+            "description": "步道編號",
+            "in": "path",
+            "name": "TrailID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Trail"
+                }
+              }
+            },
+            "description": "步道基本資料"
+          }
+        },
+        "summary": "取得[指定編號]的步道基本資料",
+        "tags": [
+          "Trail 步道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/TrailFacility": {
+      "get": {
+        "description": "描述步道周邊設施基本資料，包括設施唯一識別碼、名稱、空間資料、設施類型、描述等內容。",
+        "operationId": "Tourism_0503",
+        "parameters": [
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "過濾",
+            "in": "query",
+            "name": "$filter",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "排序",
+            "in": "query",
+            "name": "$orderby",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "取前幾筆",
+            "in": "query",
+            "name": "$top",
+            "schema": {
+              "default": 10,
+              "maximum": 500,
+              "type": "integer"
+            }
+          },
+          {
+            "description": "跳過前幾筆",
+            "in": "query",
+            "name": "$skip",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "value": {
+                      "items": {
+                        "$ref": "#/components/schemas/TrailFacility"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "description": "步道周邊設施基本資料"
+          }
+        },
+        "summary": "取得步道周邊設施基本資料",
+        "tags": [
+          "Trail 步道資料"
+        ]
+      }
+    },
+    "/service/odata/V2/Tourism/TrailFacility/{TrailID}": {
+      "get": {
+        "description": "描述步道周邊設施基本資料，包括設施唯一識別碼、名稱、空間資料、設施類型、描述等內容。",
+        "operationId": "Tourism_0504",
+        "parameters": [
+          {
+            "description": "步道編號",
+            "in": "path",
+            "name": "TrailID",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "挑選",
+            "in": "query",
+            "name": "$select",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrailFacility"
+                }
+              }
+            },
+            "description": "步道周邊設施資料"
+          }
+        },
+        "summary": "取得[指定步道編號]的周邊設施資料",
+        "tags": [
+          "Trail 步道資料"
+        ]
+      }
+    }
+  },
+  "security": [
+    {
+      "TDX": []
+    }
+  ],
+  "servers": [
+    {
+      "url": "https://tdx.transportdata.tw/api/tourism"
+    }
+  ]
+}
