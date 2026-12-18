@@ -1,6 +1,10 @@
+version: "2"
+
 linters:
-  # Enabled by default, see https://github.com/golangci/golangci-lint#enabled-by-default-linters
+  enable:
+    - revive
+
+formatters:
   enable:
     - gofmt
     - goimports
-    - revive
