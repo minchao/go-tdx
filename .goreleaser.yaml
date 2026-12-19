@@ -1,0 +1,31 @@
+# GoReleaser creates the GitHub Release when a v* tag is pushed; see
+# .github/workflows/release.yml. go-tdx is a library, so nothing is built.
+version: 2
+
+builds:
+  - skip: true
+
+changelog:
+  use: git
+  sort: asc
+  abbrev: 7
+  # A commit goes into the first group whose regexp matches.
+  groups:
+    - title: Breaking Changes
+      regexp: '^.*?\w+(\(.+\))?!:.+$'
+      order: 0
+    - title: Features
+      regexp: '^.*?feat(\(.+\))?:.+$'
+      order: 1
+    - title: Bug Fixes
+      regexp: '^.*?fix(\(.+\))?:.+$'
+      order: 2
+    - title: Others
+      order: 999
+  filters:
+    exclude:
+      - '^(docs|test|ci)(\(.+\))?:'
+      - '^chore\(deps\):'
+
+release:
+  prerelease: auto
