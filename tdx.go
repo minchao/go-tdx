@@ -83,8 +83,9 @@ func WithTokenURL(u string) Option {
 }
 
 // WithRateLimit sends at most n API requests in any period, waiting before a
-// request that would exceed it; retries after 429 count as requests. The
-// wait is controlled by the ctx of the request.
+// request that would exceed it; retries after 429 count as requests. A
+// request whose context deadline comes before its turn fails at once with a
+// [*RateLimitError] instead of waiting for the deadline.
 //
 // The limit applies to the returned client only: it cannot account for
 // other clients or processes using the same key, so 429 responses can still
@@ -104,7 +105,8 @@ func WithRateLimit(n int, period time.Duration) Option {
 //   - drops the cached token and retries once when the API rejects it with
 //     401 "invalid token", for example after the key was reset;
 //   - retries GET requests answered with 429 Too Many Requests after the
-//     Retry-After delay (see [WithMaxRetries]);
+//     Retry-After delay (see [WithMaxRetries]), unless the delay exceeds the
+//     deadline of the request context: the 429 is then returned at once;
 //   - optionally spaces out requests to stay under the rate limit (see
 //     [WithRateLimit]).
 //
