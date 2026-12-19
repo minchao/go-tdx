@@ -110,7 +110,7 @@ func (f *fakeTDX) revokeAll() {
 }
 
 func (f *fakeTDX) client(id, secret string, opts ...Option) *http.Client {
-	opts = append([]Option{withTokenURL(f.server.URL + "/token")}, opts...)
+	opts = append([]Option{WithTokenURL(f.server.URL + "/token")}, opts...)
 	c := NewHTTPClient(context.Background(), id, secret, opts...)
 	// Do not wait for real in tests.
 	c.Transport.(*retryTransport).sleep = func(time.Duration) <-chan time.Time {
@@ -264,6 +264,17 @@ func TestNewHTTPClient_rateLimitExhausted(t *testing.T) {
 	}
 	if f.apiCalls != 3 {
 		t.Errorf("want 3 API calls, got %d", f.apiCalls)
+	}
+	if d, ok := apiErr.RetryAfter(); !ok || d != time.Second {
+		t.Errorf("RetryAfter() = %v, %v; want 1s, true", d, ok)
+	}
+}
+
+func TestAPIError_RetryAfterMissing(t *testing.T) {
+	for _, e := range []*APIError{{}, {Header: http.Header{"Retry-After": {"soon"}}}} {
+		if d, ok := e.RetryAfter(); ok || d != 0 {
+			t.Errorf("RetryAfter() = %v, %v; want 0, false", d, ok)
+		}
 	}
 }
 

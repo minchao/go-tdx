@@ -44,6 +44,8 @@ type options struct {
 	maxWait    time.Duration
 	userAgent  string
 	tokenURL   string
+	rateN      int
+	ratePer    time.Duration
 }
 
 // Option configures the client returned by [NewHTTPClient].
@@ -74,9 +76,26 @@ func WithUserAgent(ua string) Option {
 	return func(o *options) { o.userAgent = ua }
 }
 
-// withTokenURL overrides the token endpoint, for tests.
-func withTokenURL(u string) Option {
+// WithTokenURL sets the OAuth2 token endpoint. The default is [TokenURL].
+// It lets tests serve tokens and API responses from one httptest.Server.
+func WithTokenURL(u string) Option {
 	return func(o *options) { o.tokenURL = u }
+}
+
+// WithRateLimit sends at most n API requests in any period, waiting before a
+// request that would exceed it; retries after 429 count as requests. The
+// wait is controlled by the ctx of the request.
+//
+// The limit applies to the returned client only: it cannot account for
+// other clients or processes using the same key, so 429 responses can still
+// happen and are retried as usual. Token requests are not counted: the
+// token endpoint has a separate limit of 20 requests a minute per client ID.
+//
+// The API limit depends on the subscription plan
+// (https://tdx.transportdata.tw/pricing), so there is no default limit.
+// n <= 0 or period <= 0 disables the limit.
+func WithRateLimit(n int, period time.Duration) Option {
+	return func(o *options) { o.rateN, o.ratePer = n, period }
 }
 
 // NewHTTPClient returns an *http.Client for the TDX API. It obtains, caches
@@ -85,14 +104,16 @@ func withTokenURL(u string) Option {
 //   - drops the cached token and retries once when the API rejects it with
 //     401 "invalid token", for example after the key was reset;
 //   - retries GET requests answered with 429 Too Many Requests after the
-//     Retry-After delay (see [WithMaxRetries]).
+//     Retry-After delay (see [WithMaxRetries]);
+//   - optionally spaces out requests to stay under the rate limit (see
+//     [WithRateLimit]).
 //
 // ctx is kept and used for every token request, so it must outlive the
 // client: use context.Background() or another long-lived context, and
 // control each call with the ctx argument of the generated methods.
 //
-// Share the returned client: every client fetches its own token, and token
-// requests count against the rate limit.
+// Share the returned client: every client fetches its own token, and the
+// token endpoint allows only 20 requests a minute per client ID.
 func NewHTTPClient(ctx context.Context, clientID, clientSecret string, opts ...Option) *http.Client {
 	o := options{
 		maxRetries: 3,
@@ -115,13 +136,15 @@ func NewHTTPClient(ctx context.Context, clientID, clientSecret string, opts ...O
 	}
 	ctx = context.WithValue(ctx, oauth2.HTTPClient, &http.Client{Transport: base})
 	source := newResettableTokenSource(func() oauth2.TokenSource { return cfg.TokenSource(ctx) })
-	return &http.Client{
-		Transport: &retryTransport{
-			next:       &oauth2.Transport{Source: source, Base: base},
-			source:     source,
-			maxRetries: o.maxRetries,
-			maxWait:    o.maxWait,
-			userAgent:  o.userAgent,
-		},
+	rt := &retryTransport{
+		next:       &oauth2.Transport{Source: source, Base: base},
+		source:     source,
+		maxRetries: o.maxRetries,
+		maxWait:    o.maxWait,
+		userAgent:  o.userAgent,
 	}
+	if o.rateN > 0 && o.ratePer > 0 {
+		rt.limiter = newWindowLimiter(o.rateN, o.ratePer)
+	}
+	return &http.Client{Transport: rt}
 }

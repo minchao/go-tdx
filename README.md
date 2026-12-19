@@ -67,9 +67,13 @@ for _, r := range *resp.JSON200 {
 - 同一個程序共用一個 `*http.Client`。它會快取 access token，到期前自動更新；token 被拒絕（`401 invalid token`）時會重新取得一次。
 - 錯誤有兩種：取得 token 失敗時，產生的方法會回傳 `error`；API 回傳的錯誤狀態不是 `error`，`JSON200` 會是 `nil`，請用 `tdx.CheckResponse` 檢查。
 - 頻率限制：超過時 API 回傳 `429`，client 會依 `Retry-After` 等待後重試（預設最多 3 次，可用 `tdx.WithMaxRetries` 調整）。等待期間受呼叫時傳入的 `ctx` 控制。
+  - 想主動避開上限，可用 `tdx.WithRateLimit(5, time.Minute)` 限制送出的頻率。上限依[訂閱方案](https://tdx.transportdata.tw/pricing)而不同，所以沒有預設值；token 端點另有每個 Client ID 每分鐘 20 次的限制，不計入這裡；它只計算同一個 client 的請求，多個程序共用金鑰時仍可能收到 `429`。
+  - 重試用完仍是 `429` 時，可用 `(*tdx.APIError).RetryAfter()` 取得建議的等待時間。
+- `basic/bus/v3` 的一般公車 `City` 端點（例如 `Route/City/{City}`）目前只接受 `Tainan`，其他城市會回傳 `400`，請改用 `basic/bus`（v2）。
 - `$top` 沒有預設值：不指定時伺服器會回傳全部資料，資料量大的端點請用 `$top`、`$skip` 分頁。
 - 時間欄位都是字串：TDX 的時間格式不一致（例如 `2026-12-19`、`2026-12-19T11:40`），請用 `tdx.ParseTime` 解析；沒有時區的值視為台北時間。
 - 方法與型別名稱來自 TDX 定義檔的 `operationId` 與 schema 名稱。
+- 測試時可用 `tdx.WithTokenURL` 把 token 端點指向 `httptest.Server`，和 API 一起模擬。
 
 ## 開發
 

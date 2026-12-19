@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"net/http"
 	"strings"
+	"time"
 )
 
 // APIError is an error status returned by the TDX API.
@@ -23,6 +24,14 @@ func (e *APIError) Error() string {
 		return "tdx: " + e.Status
 	}
 	return fmt.Sprintf("tdx: %s: %s", e.Status, e.Message)
+}
+
+// RetryAfter returns how long the Retry-After header of the response asks
+// to wait, and false if there is none or it cannot be parsed. TDX sends it
+// with 429 Too Many Requests, which reaches the caller once the retries of
+// [NewHTTPClient] are used up or the wait exceeds [WithMaxRetryWait].
+func (e *APIError) RetryAfter() (time.Duration, bool) {
+	return retryAfter(e.Header.Get("Retry-After"), time.Now())
 }
 
 // CheckResponse returns an *APIError if the API answered with a status other
