@@ -51,6 +51,7 @@ type retryTransport struct {
 	maxRetries int
 	maxWait    time.Duration
 	userAgent  string
+	limiter    *windowLimiter                       // nil without WithRateLimit
 	sleep      func(time.Duration) <-chan time.Time // for tests
 }
 
@@ -62,6 +63,11 @@ func (t *retryTransport) RoundTrip(req *http.Request) (*http.Response, error) {
 	replayable := req.Body == nil || req.Body == http.NoBody
 	tokenReset := false
 	for retries := 0; ; {
+		if t.limiter != nil {
+			if err := t.limiter.wait(req.Context()); err != nil {
+				return nil, err
+			}
+		}
 		resp, err := t.next.RoundTrip(req)
 		if err != nil || !replayable {
 			return resp, err

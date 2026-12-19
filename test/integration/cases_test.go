@@ -66,8 +66,8 @@ var cases = []apiCase{
 		},
 	},
 	{
-		// Only Tainan is accepted, although the specification lists 22
-		// cities. Covers the Items patch in spec/patch.go.
+		// Both the specification and the API accept only Tainan for the
+		// City endpoints. Covers the Items patch in spec/patch.go.
 		name: "bus_v3_route", server: tdx.ServerBasic, path: "/v3/Bus/Route/City/Tainan",
 		run: func(t *testing.T, ctx context.Context, server string, hc *http.Client) {
 			c := must(busv3.NewClientWithResponses(server, busv3.WithHTTPClient(hc)))
