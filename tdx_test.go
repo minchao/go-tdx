@@ -295,12 +295,30 @@ func TestNewHTTPClient_rateLimitContextCanceled(t *testing.T) {
 	c := f.client("id", "secret")
 	never := make(chan time.Time)
 	c.Transport.(*retryTransport).sleep = func(time.Duration) <-chan time.Time { return never }
-	ctx, cancel := context.WithTimeout(context.Background(), 50*time.Millisecond)
+	req, _ := http.NewRequestWithContext(cancelSoon(t), http.MethodGet, f.server.URL+"/api/x", nil)
+	_, err := c.Do(req)
+	if !errors.Is(err, context.Canceled) {
+		t.Fatalf("want context.Canceled, got %v", err)
+	}
+}
+
+func TestNewHTTPClient_rateLimitPastDeadline(t *testing.T) {
+	f := newFakeTDX(t)
+	f.rateLimited = 1
+	f.retryAfter = "30"
+	c := f.client("id", "secret")
+	never := make(chan time.Time)
+	c.Transport.(*retryTransport).sleep = func(time.Duration) <-chan time.Time { return never }
+	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
 	defer cancel()
 	req, _ := http.NewRequestWithContext(ctx, http.MethodGet, f.server.URL+"/api/x", nil)
-	_, err := c.Do(req)
-	if !errors.Is(err, context.DeadlineExceeded) {
-		t.Fatalf("want context.DeadlineExceeded, got %v", err)
+	resp, err := c.Do(req)
+	if err != nil {
+		t.Fatal(err)
+	}
+	_ = resp.Body.Close()
+	if resp.StatusCode != http.StatusTooManyRequests || f.apiCalls != 1 {
+		t.Errorf("want the 429 returned at once, got %d after %d calls", resp.StatusCode, f.apiCalls)
 	}
 }
 

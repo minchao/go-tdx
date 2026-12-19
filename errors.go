@@ -26,10 +26,23 @@ func (e *APIError) Error() string {
 	return fmt.Sprintf("tdx: %s: %s", e.Status, e.Message)
 }
 
+// RateLimitError is returned, wrapped in a *url.Error, when [WithRateLimit]
+// would make a request wait past the deadline of its context. The request
+// is not sent. Unlike a context error, it is returned at once: retry after
+// Wait.
+type RateLimitError struct {
+	Wait time.Duration
+}
+
+func (e *RateLimitError) Error() string {
+	return fmt.Sprintf("tdx: rate limit: request would wait %v, past the context deadline", e.Wait.Round(time.Millisecond))
+}
+
 // RetryAfter returns how long the Retry-After header of the response asks
 // to wait, and false if there is none or it cannot be parsed. TDX sends it
 // with 429 Too Many Requests, which reaches the caller once the retries of
-// [NewHTTPClient] are used up or the wait exceeds [WithMaxRetryWait].
+// [NewHTTPClient] are used up, or when the wait exceeds [WithMaxRetryWait]
+// or the deadline of the request context.
 func (e *APIError) RetryAfter() (time.Duration, bool) {
 	return retryAfter(e.Header.Get("Retry-After"), time.Now())
 }

@@ -53,15 +53,70 @@ func TestWindowLimiter(t *testing.T) {
 	}
 }
 
+// cancelSoon returns a context without a deadline that is canceled after a
+// short while.
+func cancelSoon(t *testing.T) context.Context {
+	ctx, cancel := context.WithCancel(context.Background())
+	timer := time.AfterFunc(50*time.Millisecond, cancel)
+	t.Cleanup(func() { timer.Stop(); cancel() })
+	return ctx
+}
+
 func TestWindowLimiter_contextCanceled(t *testing.T) {
 	l := newWindowLimiter(1, time.Hour)
-	ctx, cancel := context.WithTimeout(context.Background(), 50*time.Millisecond)
+	ctx := cancelSoon(t)
+	if err := l.wait(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if err := l.wait(ctx); !errors.Is(err, context.Canceled) {
+		t.Errorf("want context.Canceled, got %v", err)
+	}
+}
+
+func TestWindowLimiter_queues(t *testing.T) {
+	c := &fakeClock{now: time.Date(2026, 12, 19, 0, 0, 0, 0, time.UTC)}
+	l := c.limiter(1, time.Minute)
+	// Waiters that arrive together get successive turns, without the clock
+	// moving in between.
+	l.after = func(d time.Duration) <-chan time.Time {
+		c.waits = append(c.waits, d)
+		ch := make(chan time.Time, 1)
+		ch <- c.now
+		return ch
+	}
+	for range 3 {
+		_ = l.wait(context.Background())
+	}
+	if want := []time.Duration{time.Minute, 2 * time.Minute}; len(c.waits) != 2 || c.waits[0] != want[0] || c.waits[1] != want[1] {
+		t.Errorf("waits = %v, want %v", c.waits, want)
+	}
+}
+
+func TestWindowLimiter_failsBeforeDeadline(t *testing.T) {
+	l := newWindowLimiter(1, time.Hour)
+	ctx, cancel := context.WithTimeout(context.Background(), time.Minute)
 	defer cancel()
 	if err := l.wait(ctx); err != nil {
 		t.Fatal(err)
 	}
-	if err := l.wait(ctx); !errors.Is(err, context.DeadlineExceeded) {
-		t.Errorf("want context.DeadlineExceeded, got %v", err)
+	start := time.Now()
+	err := l.wait(ctx)
+	var rlErr *RateLimitError
+	if !errors.As(err, &rlErr) {
+		t.Fatalf("want RateLimitError, got %v", err)
+	}
+	if rlErr.Wait <= 59*time.Minute || rlErr.Wait > time.Hour {
+		t.Errorf("Wait = %v, want about 1h", rlErr.Wait)
+	}
+	if errors.Is(err, context.DeadlineExceeded) {
+		t.Error("a RateLimitError must not look like a context error")
+	}
+	if time.Since(start) > time.Second {
+		t.Error("want an immediate error")
+	}
+	// The failed request reserved nothing.
+	if len(l.times) != 1 {
+		t.Errorf("want 1 reservation, got %d", len(l.times))
 	}
 }
 
@@ -88,14 +143,36 @@ func TestNewHTTPClient_withRateLimitContextCanceled(t *testing.T) {
 	f := newFakeTDX(t)
 	c := f.client("id", "secret", WithRateLimit(1, time.Hour))
 	get(t, c, f.server.URL+"/api/x")
-	ctx, cancel := context.WithTimeout(context.Background(), 50*time.Millisecond)
-	defer cancel()
-	req, _ := http.NewRequestWithContext(ctx, http.MethodGet, f.server.URL+"/api/x", nil)
-	if _, err := c.Do(req); !errors.Is(err, context.DeadlineExceeded) {
-		t.Fatalf("want context.DeadlineExceeded, got %v", err)
+	req, _ := http.NewRequestWithContext(cancelSoon(t), http.MethodGet, f.server.URL+"/api/x", nil)
+	if _, err := c.Do(req); !errors.Is(err, context.Canceled) {
+		t.Fatalf("want context.Canceled, got %v", err)
 	}
 	if f.apiCalls != 1 {
 		t.Errorf("want 1 API call, got %d", f.apiCalls)
+	}
+}
+
+func TestNewHTTPClient_withRateLimitDeadline(t *testing.T) {
+	f := newFakeTDX(t)
+	c := f.client("id", "secret", WithRateLimit(1, time.Hour))
+	get(t, c, f.server.URL+"/api/x")
+	ctx, cancel := context.WithTimeout(context.Background(), time.Minute)
+	defer cancel()
+	req, _ := http.NewRequestWithContext(ctx, http.MethodGet, f.server.URL+"/api/x", nil)
+	_, err := c.Do(req)
+	var rlErr *RateLimitError
+	if !errors.As(err, &rlErr) || rlErr.Wait <= 59*time.Minute {
+		t.Fatalf("want RateLimitError with Wait about 1h, got %v", err)
+	}
+	if f.apiCalls != 1 {
+		t.Errorf("want 1 API call, got %d", f.apiCalls)
+	}
+}
+
+func TestRateLimitError(t *testing.T) {
+	err := &RateLimitError{Wait: 12345678 * time.Microsecond}
+	if got := err.Error(); got != "tdx: rate limit: request would wait 12.346s, past the context deadline" {
+		t.Errorf("Error() = %q", got)
 	}
 }
 

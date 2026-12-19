@@ -78,7 +78,7 @@ func (t *retryTransport) RoundTrip(req *http.Request) (*http.Response, error) {
 			t.source.reset(bearerToken(resp.Request))
 		case resp.StatusCode == http.StatusTooManyRequests && retries < t.maxRetries:
 			wait, ok := retryAfter(resp.Header.Get("Retry-After"), time.Now())
-			if !ok || wait > t.maxWait {
+			if !ok || wait > t.maxWait || exceedsDeadline(req.Context(), wait) {
 				return resp, nil
 			}
 			retries++
