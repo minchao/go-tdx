@@ -1,7 +1,6 @@
 package integration
 
 import (
-	"context"
 	"net/http"
 	"net/http/httptest"
 	"os"
@@ -11,6 +10,7 @@ import (
 
 // TestOffline runs every case against the response recorded in testdata.
 func TestOffline(t *testing.T) {
+	mismatches := map[string][]string{}
 	for _, c := range cases {
 		t.Run(c.name, func(t *testing.T) {
 			body, err := os.ReadFile(filepath.Join("testdata", c.name+".json"))
@@ -28,7 +28,10 @@ func TestOffline(t *testing.T) {
 				_, _ = w.Write(body)
 			}))
 			defer srv.Close()
-			c.run(t, context.Background(), srv.URL, srv.Client())
+			if issues := runCase(t, c, srv.URL, srv.Client()); len(issues) > 0 {
+				mismatches[c.name] = issues
+			}
 		})
 	}
+	logSummary(t, mismatches)
 }

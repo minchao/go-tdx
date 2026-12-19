@@ -10,7 +10,6 @@ import (
 	"path/filepath"
 	"regexp"
 	"testing"
-	"time"
 
 	"github.com/minchao/go-tdx"
 )
@@ -35,13 +34,15 @@ func TestIntegration(t *testing.T) {
 		recordHook = record
 		t.Cleanup(func() { recordHook = nil })
 	}
+	mismatches := map[string][]string{}
 	for _, c := range cases {
 		t.Run(c.name, func(t *testing.T) {
-			ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
-			defer cancel()
-			c.run(t, ctx, c.server, hc)
+			if issues := runCase(t, c, c.server, hc); len(issues) > 0 {
+				mismatches[c.name] = issues
+			}
 		})
 	}
+	logSummary(t, mismatches)
 }
 
 // maxFixtureItems is the most elements an array keeps in a fixture: the
