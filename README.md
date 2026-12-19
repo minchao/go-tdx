@@ -116,7 +116,18 @@ GitHub Actions 每月執行 `make spec && make generate`，有異動時自動開
 
 ## 更新日誌
 
-請參考 [CHANGELOG.md](./CHANGELOG.md)。
+請參考 [GitHub Releases](https://github.com/minchao/go-tdx/releases)。
+
+### 發布新版本
+
+推送 `v*` tag 後，[GoReleaser](https://goreleaser.com/) 會依 Conventional Commits 整理上一個 tag 以來的 commit，建立 GitHub Release。版號依上次發布以來的 commit 決定：有 `!`（破壞性變更）或 `feat` 升 minor（1.0 之前），只有 `fix` 升 patch。
+
+```console
+git tag v0.21.0
+git push origin v0.21.0
+```
+
+PR 以 squash merge 合併時，PR 標題會成為 `master` 上的 commit 訊息，所以 PR 標題也要符合 Conventional Commits。
 
 ## 問題與合併請求
 
