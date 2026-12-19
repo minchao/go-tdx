@@ -11,16 +11,19 @@
 // Each case checks that the request succeeds, that the response decodes and
 // that its main data is not empty: a response that does not match the
 // specification may decode without error and still lose its data. It also
-// logs, without failing, where the response does not match the
-// specification, so that new mismatches can be patched in spec/patch.go.
+// compares the response with the specification in spec/ (conformance_test.go)
+// and logs, without failing, missing required fields and undeclared fields,
+// so that new mismatches can be patched in spec/patch.go.
 package integration
 
 import (
-	"bytes"
 	"context"
-	"encoding/json"
 	"net/http"
+	"sort"
+	"strings"
+	"sync"
 	"testing"
+	"time"
 
 	"github.com/minchao/go-tdx"
 	advbike "github.com/minchao/go-tdx/advanced/bike/v2"
@@ -231,8 +234,65 @@ var cases = []apiCase{
 // recordHook is set by integration_test.go to save responses as fixtures.
 var recordHook func(t *testing.T, body []byte)
 
+// responses holds the body each case received, keyed by its *testing.T, for
+// runCase to check against the specification.
+var responses sync.Map
+
+// runCase runs c and returns where its response does not match the
+// specification. The mismatches are logged, not reported as failures: TDX
+// often adds fields, and missing data is caught by the case itself.
+//
+// Each call may take minutes when it waits for the rate limit.
+func runCase(t *testing.T, c apiCase, server string, hc *http.Client) []string {
+	t.Helper()
+	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
+	defer cancel()
+	defer responses.Delete(t)
+	c.run(t, ctx, server, hc)
+	b, ok := responses.Load(t)
+	if !ok {
+		return nil
+	}
+	body := b.([]byte)
+	if recordHook != nil {
+		recordHook(t, body)
+	}
+	issues, err := conformance(c.server, c.path, body)
+	if err != nil {
+		t.Error(err)
+		return nil
+	}
+	for _, i := range issues {
+		t.Log("specification mismatch:", i)
+	}
+	return issues
+}
+
+// logSummary logs the specification mismatches of all cases together.
+func logSummary(t *testing.T, mismatches map[string][]string) {
+	t.Helper()
+	if len(mismatches) == 0 {
+		t.Log("all responses match the specifications")
+		return
+	}
+	names := make([]string, 0, len(mismatches))
+	for name := range mismatches {
+		names = append(names, name)
+	}
+	sort.Strings(names)
+	var b strings.Builder
+	b.WriteString("responses that do not match the specifications:")
+	for _, name := range names {
+		b.WriteString("\n  " + name)
+		for _, i := range mismatches[name] {
+			b.WriteString("\n    - " + i)
+		}
+	}
+	t.Log(b.String())
+}
+
 // check fails the test if the call failed or returned an error status, and
-// logs where the response does not match the specification.
+// keeps the body for runCase.
 func check[T any](t *testing.T, err error, httpResp *http.Response, body []byte, json200 *T) *T {
 	t.Helper()
 	if err != nil {
@@ -241,18 +301,10 @@ func check[T any](t *testing.T, err error, httpResp *http.Response, body []byte,
 	if err := tdx.CheckResponse(httpResp, body); err != nil {
 		t.Fatal(err)
 	}
-	if recordHook != nil {
-		recordHook(t, body)
-	}
 	if httpResp.StatusCode != http.StatusOK || json200 == nil {
 		t.Fatalf("status %d, JSON200 %v", httpResp.StatusCode, json200)
 	}
-	dec := json.NewDecoder(bytes.NewReader(body))
-	dec.DisallowUnknownFields()
-	var strict T
-	if err := dec.Decode(&strict); err != nil {
-		t.Logf("response does not match the specification: %v", err)
-	}
+	responses.Store(t, body)
 	return json200
 }
 
