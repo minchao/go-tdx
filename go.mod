@@ -9,7 +9,7 @@ toolchain go1.27.5
 retract [v0.0.1, v0.15.0]
 
 require (
-	github.com/oapi-codegen/runtime v1.10.0
+	github.com/oapi-codegen/runtime v1.10.1
 	golang.org/x/oauth2 v0.38.0
 )
 
