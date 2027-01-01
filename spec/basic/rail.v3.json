@@ -3998,13 +3998,13 @@
               "name": "Ja"
             }
           },
-          "Kr": {
+          "Ko": {
             "description": "韓文名稱",
             "nullable": true,
             "title": "String",
             "type": "string",
             "xml": {
-              "name": "Kr"
+              "name": "Ko"
             }
           },
           "Zh_tw": {

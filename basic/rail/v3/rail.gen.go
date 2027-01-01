@@ -4134,8 +4134,8 @@ type PTXServiceDTORailSpecificationV3TRACommonTRANameType struct {
 	// Ja 日文名稱
 	Ja *string `json:"Ja"`
 
-	// Kr 韓文名稱
-	Kr *string `json:"Kr"`
+	// Ko 韓文名稱
+	Ko *string `json:"Ko"`
 
 	// ZhTw 中文名稱
 	ZhTw *string `json:"Zh_tw"`
